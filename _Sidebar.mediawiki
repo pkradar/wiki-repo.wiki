@@ -1,1 +1,1 @@
-<a href="https://www.patreon.com/bePatron?u=40614053" data-patreon-widget-type="become-patron-button">Join us on Patron!</a>
+<a href="https://www.patreon.com/bePatron?u=40614053" data-patreon-widget-type="become-patron-button">Join us on Patreon!</a>
