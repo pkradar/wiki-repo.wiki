@@ -1,1 +1,0 @@
-https://github.com/pkmaps/wiki-repo/blob/main/.github/FUNDING.yml
