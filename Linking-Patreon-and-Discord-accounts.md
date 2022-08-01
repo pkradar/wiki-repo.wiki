@@ -1,4 +1,3 @@
-# Linking Patreon and Discord accounts
 Based on the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
 
 1. Log in to your Patreon account
