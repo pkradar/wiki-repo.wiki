@@ -16,6 +16,7 @@ Based on the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/2
 ## 4. Click the Connect button next to Discord under App Integrations
 ![Screenshot 2022-06-07 133825](https://user-images.githubusercontent.com/41926716/182243503-712beaf1-7ad6-4a1c-84a4-3b48916cb3fe.png)
 ## 5. Enter the email address or phone number you use to log in with Discord and your password and click the Login button
+![image](https://user-images.githubusercontent.com/41926716/182244773-e3dcda0c-ff1d-43ab-ab3c-da8ab6f6d9cf.png)
 ## 6. Click the Authorize button 
 ![Screenshot 2022-06-07 133901](https://user-images.githubusercontent.com/41926716/182244404-9c88a913-ddb7-414c-a5b9-e32be3d8736e.png)
 ## 7. You've successfully linked Discord to Patreon! You may need to refresh the page
