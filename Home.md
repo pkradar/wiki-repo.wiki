@@ -1,5 +1,6 @@
 # Welcome to PK Radar
-
+#### >> Under construction <<
+Help make this Wiki better via [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852) on Discord.<br>
 
 
 ## Getting Started
@@ -12,5 +13,6 @@ Join free with the [PK Radar Discord invite](https://discord.gg/9eJDEedtfz) and 
 [PK links on Linktr.ee](https://linktr.ee/pkradar)
 
 ## New Web GUI
-Primer  
-FAQ  
+Prime<br> 
+FAQ<br>
+
