@@ -10,7 +10,7 @@ Join free with the [PK Radar Discord invite](https://discord.gg/9eJDEedtfz) and 
 [Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)  
 
 ## Important Links
-[PK links on Linktr.ee](https://linktr.ee/pkradar)
+--> [PK Linktr.ee](https://linktr.ee/pkradar) <--
 
 ## New Web GUI
 [React GUI Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
