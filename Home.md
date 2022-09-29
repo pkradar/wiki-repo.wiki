@@ -13,6 +13,6 @@ Join free with the [PK Radar Discord invite](https://discord.gg/9eJDEedtfz) and 
 [PK links on Linktr.ee](https://linktr.ee/pkradar)
 
 ## New Web GUI
-Prime<br> 
+[React GUI Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
 FAQ<br>
 
