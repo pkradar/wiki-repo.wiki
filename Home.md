@@ -16,7 +16,7 @@ Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 [Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)<br>
 
 ## Web Map βeta
-[Getting started Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
+[Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
 [FAQ](https://github.com/pkradar/wiki-repo/wiki/Web-FAQ)<br>
 [Map Link](https://beta.pkradar.com)<br>
 ## Alerts via Discord
