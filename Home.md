@@ -23,16 +23,16 @@ Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 [How to](https://github.com/pkradar/wiki-repo/wiki/Alerts)
 ## Links
 #### Current
-[Map βeta](https://beta.pkradar.com)<br>
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
+[Map βeta](https://beta.pkradar.com)<br>
 [Discord Invite](https://discord.gg/9eJDEedtfz) - Discussions, fun, help, alerts and more<br>
-[Public Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - What's being worked on<br>
-[Areas Scanned](https://fences.pkradar.com/) - Fences, POIs, Raids, IVs etc.<br>
-[Feedback](https://forms.gle/MXSEiwraLejyk7wn9) - Leave a note, what works, what doesn't, suggestions<br>
+[Project Board](https://github.com/users/mattlesnake/projects/3/views/2)<br>
+[Areas Scanned](https://fences.pkradar.com/)
+[Feedback](https://forms.gle/MXSEiwraLejyk7wn9)
 
 #### _Phasing out Oct 2022_<br>
 
-[Alerts Setup](https://alerts.phokingmaps.com/)<br>
+[Alerts Config](https://alerts.phokingmaps.com/)<br>
 [Asheboro](https://asheboro.phokingmaps.com/)<br>
 [CAM (Cary Apex Morrisville)](https://cam.phokingmaps.com/)<br>
 [Chapel Hill](https://chapelhill.phokingmaps.com/)<br>
