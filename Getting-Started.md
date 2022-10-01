@@ -18,6 +18,8 @@ Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br
 ## Becoming a Member
 ### Membership Types
 #### Community Access features
+> These features are available free for members but **are not free to run**<br>
+> Please contribute via Patreon to support operations and development
 ##### Points of interest (POI)
 * Stops & Gyms
 * Quests
@@ -28,20 +30,22 @@ Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br
 * Location and type
 * IVs
 * PvP ranking
-> These features are free for members but not free to run<br>
-> Please contribute via Patreon to support operations and development
+* Channel alerts for popular configurations
 #### Patreon member features
-* Personal, self-customized DM Alerts
+> New, exclusive, and resource intensive features support PK Radar's health via Patreon<br>
+
+* Personally customized DM Alerts
 * Expanded areas
 * Interactive Weather
 * Gym badge tracking
 * Spawn points and more
-> New, exclusive, and resource intensive features support PK Radar's health via Patreon<br>
-See the PK Patreon in your area for current feature sets
+
+See the PK Patreon in your area for more current info:<br>
 [PK Radar Main](https://www.patreon.com/phokingmaps)<br>
-[PK Radar Cabarrus Co](https://www.patreon.com/)<br>
-[PK Radar GSO](https://www.patreon.com/pkmapsgreensboro)<br>
-[PK Radar Asheboro](https://www.patreon.com/pkmapsasheboro)<br>
+[Asheboro](https://www.patreon.com/pkmapsasheboro)<br>
+[Cabarrus](https://www.patreon.com/)<br>
+[GSO](https://www.patreon.com/pkmapsgreensboro)<br>
+
 ## Signing Up
 Both membership types work. Switch anytime.
 #### Community Access
