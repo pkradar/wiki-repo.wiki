@@ -1,7 +1,7 @@
 # PK Radar - _More than maps_
 **This Wiki is under heavy construction**<br>
 Please excuse the mess!<br><br>
-Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
+Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 ## Getting Started
 ### Access
@@ -15,7 +15,7 @@ Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 [Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)<br>
 
 ## Web
-[Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
+[Primer](https://github.com/pkradar/wiki-repo/wiki/Web-Primer)<br> 
 [FAQ](https://github.com/pkradar/wiki-repo/wiki/Web-FAQ)<br>
 [Map βeta](https://beta.pkradar.com)<br>
 ## Alerts
@@ -24,7 +24,7 @@ Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 #### Current
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
 [Map βeta](https://beta.pkradar.com)<br>
-[Discord Invite](https://discord.gg/9eJDEedtfz) - Discussions, fun, help, alerts and more<br>
+[Discord Invite](https://discord.gg/9eJDEedtfz)<br>
 [Project Board](https://github.com/users/mattlesnake/projects/3/views/2)<br>
 [Areas Scanned](https://fences.pkradar.com/)
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)
