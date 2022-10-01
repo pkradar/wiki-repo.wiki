@@ -1,5 +1,4 @@
-# Welcome
-## PK Radar - _More than maps_
+# PK Radar - _More than maps_
 **This Wiki is under heavy construction**<br>
 Please excuse the mess!<br><br>
 Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
