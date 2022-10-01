@@ -1,18 +1,40 @@
 # Welcome to PK Radar
-#### >> Under construction <<
-Help make this Wiki better via [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852) on Discord.<br>
-
+More than maps!<br><br>
+**This Wiki is under heavy construction**<br>
+Please excuse the mess!<br>
+Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 ## Getting Started
-Access to PK Radar content is controlled through our Discord server.  
-Join free with the [PK Radar Discord invite](https://discord.gg/9eJDEedtfz) and follow instructions in the [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093) channel  
-### Tips
-[Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)  
+### Access
+_Either or both work. Switch anytime_
+#### Community Access
+Join PK Radar free via the Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
+Get going in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
+#### Patreon
+Setup via [Patreon](https://www.patreon.com/phokingmaps)<br>
+[Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)<br>
 
-## Important Links
---> [Linktr.ee/pkradar](https://linktr.ee/pkradar) <--
+## Web Map βeta
+[Gettings started Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
+[FAQ](https://github.com/pkradar/wiki-repo/wiki/Web-FAQ)<br>
+[Link](https://beta.pkradar.com)<br>
+## Alerts via Discord
+How to
+## Links
+#### Current
+[Map βeta](https://beta.pkradar.com)<br>
+[Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
+[Discord Invite](https://discord.gg/9eJDEedtfz) - Discussions, fun, help, alerts and more<br>
+[Public Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - What's being worked on<br>
+[Areas Scanned](https://fences.pkradar.com/) - Fences, POIs, Raids, IVs etc.<br>
+[Feedback](https://forms.gle/MXSEiwraLejyk7wn9) - Leave a note, what works, what doesn't, suggestions<br>
 
-## New Web GUI
-[React GUI Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
-FAQ<br>
+#### _Phasing out Oct 2022:_<br>
 
+[Alerts Setup](https://alerts.phokingmaps.com/)<br>
+[Asheboro](https://asheboro.phokingmaps.com/)<br>
+[CAM (Cary Apex Morrisville)](https://cam.phokingmaps.com/)<br>
+[Chapel Hill](https://chapelhill.phokingmaps.com/)<br>
+[Durham](https://durham.phokingmaps.com/)<br>
+[Greensboro](https://gso.phokingmaps.com/)<br>
+[Raleigh](https://raleigh.phokingmaps.com/)<br>
