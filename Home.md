@@ -15,11 +15,11 @@ Add features and support operations/development<br>
 Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 [Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)<br>
 
-## Web Map βeta
+## Web
 [Primer](https://github.com/pkradar/wiki-repo/wiki/React-Web-GUI-Primer)<br> 
 [FAQ](https://github.com/pkradar/wiki-repo/wiki/Web-FAQ)<br>
-[Map Link](https://beta.pkradar.com)<br>
-## Alerts via Discord
+[Map βeta](https://beta.pkradar.com)<br>
+## Alerts
 [How to](https://github.com/pkradar/wiki-repo/wiki/Alerts)
 ## Links
 #### Current
