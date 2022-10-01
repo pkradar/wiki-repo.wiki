@@ -1,17 +1,17 @@
-# Welcome to PK Radar
-More than maps<br><br>
+# Welcome
+## PK Radar - More than maps
 **This Wiki is under heavy construction**<br>
-Please excuse the mess!<br>
+Please excuse the mess!<br><br>
 Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 ## Getting Started
 ### Access
 _Either or both work. Switch anytime_
 #### Community Access
-Join free via the Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
-Get going in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
-#### Premium via Patreon
-Add features and support operations and development
+Join free via Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
+Instructions in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
+#### Premium via [Patreon](https://www.patreon.com/phokingmaps)
+Add features and support operations/development<br>
 Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 [Linking Discord and Patreon Accounts](https://github.com/pkmaps/wiki-repo/wiki/Linking-Patreon-and-Discord-accounts)<br>
 
