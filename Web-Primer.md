@@ -13,4 +13,20 @@ Remember to grant PK Radar location permissions in your browser<br>
 [Setting Chrome iOS location permissions](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br><br>
 
 ### Features
-Goodies and reasons why this is the latest and greatest
+#### Runtime
+* Designed for devices - New language runs Faster, Cooler, & Less batt
+* Less logins/logouts
+
+#### Cleaner interface
+* Zones - Stop hopping sites, seamlessly scroll between cities/areas
+* Integrated Alerts config - *Goodbye Alerts site*
+* Native PvP
+* Help and Tutorials
+* Highly configurable
+
+#### Content
+* 2x Quests - Both (non)AR quests for Pokestops
+* Spawn points
+* Realtime fences
+* Gym Badge Tracking
+* Weather Cells
