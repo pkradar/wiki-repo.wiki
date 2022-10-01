@@ -3,20 +3,21 @@
 * Alerts
 * Community
 
-> PK Services are news that is valued for its timely, accurate, vast, detailed, and exclusive information<br>
-> Most features are free. Some require Premium membership added via Patreon
+> PK Services are **news** valued for timely, accurate, vast, detailed, and exclusive information<br>
+> Most features are free. Some require Premium membership added via Patreon<br><br>
+> Access does not require community participation<br>
 ## Setup Overview
-> All services require verified membership on PK Radar's Discord server<br>
-> Community participation isn't required for services<br>
-1. Join the PK Radar server (invite link)
-1. Log into the Web Map with your Discord account
-1. Setup filters and Alerts _(optional)_
+Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
+> Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
+> Services require verified membership on our server<br>
+1. [Become a member](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
+1. [Login](https://discord.gg/9eJDEedtfz) with your Discord account
+1. Configure filters and Alerts _(optional)_
 1. Enjoy playing smarter!
 
 ## Membership types
 
 ### Community Access
-The majority of services are free inside the PK Radar community and affiliated sites<br>
 > These services are free for members but not free to run<br>
 > Please contribute via Patreon to support operations and development
 #### Features
