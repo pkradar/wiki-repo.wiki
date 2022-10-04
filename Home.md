@@ -14,11 +14,11 @@ We strive to run best-in-class **live game news services** for members
 > Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 ## Membership & Access
-PK services like live maps, alerts, and community require membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
+PK services like live maps, alerts, and community require free membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
 There are 2 membership types: **Community** and **Subscribed**<br>
-_Either or both work, switch anytime_
+Either or both work, switch anytime
 
-<details><summary>Membership Features</summary>
+<details><summary>Community Access</summary>
 <p>
 
 General features are outlined here, but better updated on [Patreon](https://www.patreon.com/phokingmaps) or the [Discord](https://discord.gg/9eJDEedtfz)
@@ -46,8 +46,14 @@ General features are outlined here, but better updated on [Patreon](https://www.
    - Preconfigured popular configs
      - Hundo
      - PvP
-     - Novelty - Big Fish, Little Rats, Unowns... 
-#### Subscribed (Patreon)
+     - Novelty - Big Fish, Little Rats, Unowns...
+
+</p>
+</details>
+
+<details><summary>Subscriber Access</summary>
+<p>
+
 > New, exclusive, and resource intensive features support PK Radar's health via your subscription
 1. Discord direct message alerts
    - Customizable 24/7
@@ -65,9 +71,10 @@ General features are outlined here, but better updated on [Patreon](https://www.
    - Pioneer10 (P10)
      - Less frequently updated
      - Rural and possible future sites
-* Interactive Weather
-* Gym badge tracking
-* Spawn points and more
+3. Interactive Weather
+4. Gym badge tracking
+5. Spawn points
+... and whatever extras currently available
 
 </p>
 </details>
