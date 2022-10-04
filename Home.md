@@ -1,24 +1,27 @@
 <img src="https://user-images.githubusercontent.com/41926716/193716680-d6722533-312c-4e14-9888-8504fe5fa64a.png" alt="login" width="250"/>
 
 # PK Radar - _More than maps_
-**This Wiki is under heavy construction**<br>
-Please excuse the mess!<br>
-Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
-## Services
-* Mapping
-* Alerts
-* Community
-> PK Services are **news** valued for timely, accurate, vast, detailed, and exclusive information<br>
-> Most features are free. Some require Premium membership added via Patreon<br><br>
-> Access does not require community participation<br>
+Pilots don't look at old maps midflight<br>
+They use **_live radar_** instead - shouldn't you?<br>
+
+## Mission
+PK Radar aims to run systems giving PoGO Trainers the edge<br>
+Our systems help earn the most for time and effort put into the game<br>
+We strive to run best-in-class **live game news services** for members<br>
+<br>_Good players become great here, while excellence becomes legendary_<br>
+> **This Wiki is under heavy construction**<br>
+> Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 ## Membership & Access
-Two membership types are available _Either or both work, switch anytime_<br>
-General features are outlined here, but better updated on the [Discord](https://discord.gg/9eJDEedtfz) or [Patreon](https://www.patreon.com/phokingmaps)<br>
+PK services like live maps, alerts, and community require membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
+Two membership types are available _Either or both work, switch anytime_<br><br>
+General features are outlined here, but better updated on [Patreon](https://www.patreon.com/phokingmaps) or the [Discord](https://discord.gg/9eJDEedtfz)<br>
 Setup instructions for both in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
+> PK Services are **news** valued for timely, accurate, vast, detailed, and exclusive information<br>
+> Most features are free. Some require Premium membership added via Patreon<br><br>
+> Access and use means acceptance of [the rules](https://discord.com/channels/739865703561035778/1003774083432976494), but community participation is not necessary<br>
 #### Community Access
-> These features are available free for members but **are not free to run**<br>
-> Please contribute via Patreon to support operations and development
+
 ##### Points of interest (POI)
 * Stops & Gyms
 * Quests
@@ -30,6 +33,8 @@ Setup instructions for both in [#get-started](https://discord.com/channels/73986
 * IVs
 * PvP ranking
 * Channel alerts for popular configurations
+> These features are available free for members but **_are not free to run_**<br>
+> Please contribute via Patreon to support operations and development
 #### Patreon member features
 * Personally customized DM Alerts
 * Expanded areas
