@@ -86,11 +86,13 @@ See the Patreon in your area for more current info:<br>
 > Most features are free. Some require Premium membership added via Patreon<br><br>
 > **Access and use means acceptance of [the rules](https://discord.com/channels/739865703561035778/1003774083432976494)**, but community participation is not necessary<br>
 ## Getting Started
-Setup instructions for both in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
+Setup instructions for both in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)
+
 ## Web
-[Primer](https://github.com/pkradar/wiki-repo/wiki/Web-Primer)<br> 
+[Primer](./1.-Web)<br> 
 [FAQ](https://github.com/pkradar/wiki-repo/wiki/Web-FAQ)<br>
 [Map βeta](https://beta.pkradar.com)<br>
+
 ## Alerts
 [How to](https://github.com/pkradar/wiki-repo/wiki/Alerts)
 ## Links
