@@ -77,10 +77,10 @@ General features are outlined here, but better updated on [Patreon](https://www.
 </details>
 
 See the Patreon in your area for more current info:<br>
-[PK Radar Main](https://www.patreon.com/phokingmaps)<br>
+[PK Radar - Main](https://www.patreon.com/phokingmaps)<br>
 [Asheboro](https://www.patreon.com/pkmapsasheboro)<br>
 [Cabarrus](https://www.patreon.com/)<br>
-[GSO](https://www.patreon.com/pkmapsgreensboro)
+[Greensboro](https://www.patreon.com/pkmapsgreensboro)
 
 > PK Services are **news** valued for timely, accurate, vast, detailed, and exclusive information<br>
 > Most features are free. Some require Premium membership added via Patreon<br><br>
@@ -102,9 +102,10 @@ Setup instructions for both in [#get-started](https://discord.com/channels/73986
 [Areas Scanned](https://fences.pkradar.com/)
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)
 
-<details><summary>Phasing out Oct 2022</summary>
+<details><summary>Old</summary>
 <p>
 
+#### Phasing out Oct 2022
 [Alerts Config](https://alerts.phokingmaps.com/)<br>
 [Asheboro](https://asheboro.phokingmaps.com/)<br>
 [CAM (Cary Apex Morrisville)](https://cam.phokingmaps.com/)<br>
