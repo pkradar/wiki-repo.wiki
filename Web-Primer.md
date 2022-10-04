@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/41926716/193916530-9d706627-5357-4234-b615-b3dcfb09c639.png" alt="Init Window" width="250"/><br>
+
 ### Advantages
 <details><summary>Features</summary>
 <p>
@@ -27,6 +29,21 @@ Want to help? [Leave Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss h
 
 ## Learning the new interface
 
+<details><summary>Tutorial</summary>
+<p>
+
+Check out the tutorial<br>
+The most useful info is packed in there<br>
+
+### Revisit the tutorial
+<img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193882961-cca0f326-2688-4c01-853b-15df9f3d28c7.PNG" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193883040-7b84ec7c-368a-4b7d-b8eb-2748df176223.PNG" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193882970-2a37aee9-e1ab-40fb-96e2-53d7a0660449.PNG" alt="<TITLE>" width="250"/><br>
+
+</p>
+</details>
+
 <details><summary>Logging In</summary>
 <p>
 
@@ -49,6 +66,40 @@ Want to help? [Leave Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss h
 </p>
 </details>
 
-### Tips
+<details><summary>Location</summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details><summary>Filters</summary>
+<p>
+
+
+
+</p>
+</details>
+
+***
+
+## FAQ
+
+<details><summary>The page can't find my location</summary>
+<p>
+
 Remember to grant PK Radar location permissions in your browser<br>
-[Setting Chrome iOS location permissions](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br><br>
+[Setting Chrome iOS location permissions](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)
+
+</p>
+</details>
+
+<details><summary>How do I turn off PvP, Hundo... entirely?</summary>
+<p>
+
+Set the range of any filter to 1 ... 100 (min ... max) to disable it.
+
+</p>
+</details>
+
