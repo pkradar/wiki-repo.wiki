@@ -10,9 +10,6 @@ PK Radar aims to run systems giving PoGO Trainers the edge<br>
 Our systems help earn the most for time and effort put into the game<br>
 We strive to run best-in-class **live game news services** for members
 
-> **This Wiki is under heavy construction**<br>
-> Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
-
 ## Membership & Access
 PK services like live maps, alerts, and community require free membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
 There are 2 membership types: **Community** and **Subscribed**<br>
