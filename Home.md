@@ -44,7 +44,8 @@ See [Getting Started](./1-Getting-Started) guide
 [FAQ](https://github.com/pkradar/wiki-repo/wiki/2-Web#FAQ)<br>
 
 ## Alerts
-[How to](https://github.com/pkradar/wiki-repo/wiki/Alerts)
+[Alerts page](./3-Alerts)<br>
+[FAQ](./3-Alerts#FAQ)<br>
 
 ## Links
 
