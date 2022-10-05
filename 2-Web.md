@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/41926716/193942161-681abbd7-d99f-4749-97ac-20e04fdebbac.jpeg" alt="hundo" width="500"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193942161-681abbd7-d99f-4749-97ac-20e04fdebbac.jpeg" alt="hundo" width="400"/><br>
 
 <details><summary>Advantages</summary>
 <p>
@@ -44,8 +44,7 @@ The best stuff is packed in there<br>
 
 #### Revisiting the tutorial
 <img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="<TITLE>" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193882961-cca0f326-2688-4c01-853b-15df9f3d28c7.PNG" alt="<TITLE>" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193939873-0503b13f-90ee-4fc4-bde7-057bba477e23.jpeg" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193968573-376c3122-3cb1-41b3-9ee9-855604d22be3.jpeg" alt="<TITLE>" width="250"/><br>
 
 </p>
 </details>
@@ -84,8 +83,8 @@ The best stuff is packed in there<br>
 
 #### Enable Permissions
 <img src="https://user-images.githubusercontent.com/41926716/193940846-f6c16007-7d20-4097-b389-30b6255ca0cd.jpeg" alt="authorize permission" width="250"/><br>
-[Most Browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
-[Google Instructions](https://support.google.com/chrome/answer/142065?hl=en)<br>
+[Configure most browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
+[Google's instructions](https://support.google.com/chrome/answer/142065?hl=en)<br>
 [Chrome iOS Specific](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br>
 
 </p>
@@ -96,6 +95,30 @@ The best stuff is packed in there<br>
 
 ### Slider Bars
 <img src="https://user-images.githubusercontent.com/41926716/193938138-6e7317b3-7373-4ec9-a740-bd454ea940e9.jpeg" alt="buttons" width="400"/>
+
+</p>
+</details>
+
+<details><summary>Spawn points</summary>
+<p>
+
+### Spawn points
+<img src="https://user-images.githubusercontent.com/41926716/193975087-d95ffe4c-3ddf-4807-b0fb-73d611a3da45.jpeg" alt="spawn points" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193969505-5bcbc9a3-21e0-4720-9682-b9347d4ad3e3.JPEG" alt="spawn points" width="250"/><br>
+
+</p>
+</details>
+
+<details><summary>Gym Badges</summary>
+<p>
+
+### Gym Badges
+<img src="https://user-images.githubusercontent.com/41926716/193973848-029deec3-96f7-41ed-859f-6b9ac5aa1a9a.JPEG" alt="buttons" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193974059-22dde6e1-e8fb-45b9-a58e-4a9dfa3cd986.JPEG" alt="buttons" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193974107-15f02b8b-f2bd-4256-b675-8884d122b975.JPEG" alt="buttons" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193974607-79f79646-abf7-4109-a055-b29ffe1ae0b9.JPEG" alt="buttons" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="250"/><br>
+
 
 </p>
 </details>
