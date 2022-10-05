@@ -14,7 +14,12 @@ We strive to run best-in-class **live game news services** for members.
 > Most features are free. Some require Premium membership available via Patreon.
 
 ## Getting Started
-Setup instructions for both in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)
+See [Getting Started](./1-Getting-Started) guide
+
+### Quick Start
+
+1. Setup instructions [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
+1. Go to the main site <https://beta.pkradar.com><br>
 
 ## Web
 [Primer](./1.-Web)<br> 
@@ -23,7 +28,9 @@ Setup instructions for both in [#get-started](https://discord.com/channels/73986
 
 ## Alerts
 [How to](https://github.com/pkradar/wiki-repo/wiki/Alerts)
+
 ## Links
+
 #### Current
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
 [Web βeta](https://beta.pkradar.com)<br>
