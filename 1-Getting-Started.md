@@ -1,16 +1,16 @@
 ## Setup Overview
 
-1. [Become a member](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
-1. [Login](https://discord.gg/9eJDEedtfz) with your Discord account
+1. [Join](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
+1. [Login](https://beta.pkradar.com) with your Discord account
 1. Configure filters and Alerts _(optional)_
-1. Enjoy playing smarter!
+1. Have fun and enjoy!
 
 > The majority of features are free for members but **_are not free to run_**<br>
 > Please contribute via Patreon to support continued operation and development
 
 ## Becoming a Member
 
-## Membership & Access
+### Membership & Access
 PK services like live maps, alerts, and community require free membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
 There are 2 membership types:
 
@@ -90,7 +90,7 @@ Both membership types work. Switch anytime.
 Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
 > Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
 > Services require verified membership on our server<br>
-#### Community Access
+### Community Access
 Join free via Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
 Instructions in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
 #### Premium via [Patreon](https://www.patreon.com/phokingmaps)
