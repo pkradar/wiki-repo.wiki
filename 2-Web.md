@@ -1,6 +1,10 @@
-<img src="https://user-images.githubusercontent.com/41926716/193942161-681abbd7-d99f-4749-97ac-20e04fdebbac.jpeg" alt="hundo" width="400"/><br>
+[<img src="https://user-images.githubusercontent.com/41926716/193942161-681abbd7-d99f-4749-97ac-20e04fdebbac.jpeg" alt="hundo" width="400"/>](https://beta.pkradar.com)<br>
 
-<details><summary>Advantages</summary>
+**<https://phokingmaps.com> => <https://pkradar.com>**<br>
+This page is written for the new Sept 22 Web GUI.<br>
+The old map sites will be phased out through Oct.<br>
+
+<details><summary>Key Features</summary>
 <p>
 
 #### Runtime
@@ -24,10 +28,16 @@
 </p>
 </details>
 
+[αlpha Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1017907245637455914)<br>
+[βeta Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1024796955328659598)<br>
+> Screens shown may include features not seen in the live site<br>
+Some features are available only to Premium accounts, or were taken out during development.
+
 ## Learning the new interface
 ### Main
+Main screen cheat sheet<br>
 <img src="https://user-images.githubusercontent.com/41926716/193421707-69108561-81d1-469e-8937-59b1f0902975.JPEG" alt="buttons" width="250"/> 
-<img src="https://user-images.githubusercontent.com/41926716/193941146-9d195f29-38ee-44f6-9ad3-73d8b461bf24.JPEG" alt="raid info" width="250"/>
+<img src="https://user-images.githubusercontent.com/41926716/193941146-9d195f29-38ee-44f6-9ad3-73d8b461bf24.JPEG" alt="raid info" width="250"/><br>
 
 ***
 
@@ -38,13 +48,13 @@
 ### Built-in Tutorial
 Check out the tutorial on initial login<br>
 The best stuff is packed in there<br>
-<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="250"/><br>
 
 ***
 
 #### Revisiting the tutorial
-<img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="<TITLE>" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193968573-376c3122-3cb1-41b3-9ee9-855604d22be3.jpeg" alt="<TITLE>" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="tutorial_menu_00" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193968573-376c3122-3cb1-41b3-9ee9-855604d22be3.jpeg" alt="tutorial_menu_00" width="250"/><br>
 
 </p>
 </details>
