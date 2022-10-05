@@ -1,6 +1,6 @@
-## Quick Setup Overview
+## Overview
 
-1. [Join](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
+1. [Become a member](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
 1. [Login](https://beta.pkradar.com) with your Discord account
 1. Configure filters and Alerts _(optional)_
 1. Have fun and enjoy!
@@ -8,7 +8,7 @@
 > The majority of features are free for members but **_are not free to run_**<br>
 > Please contribute via Patreon to support continued operation and development
 
-## Becoming a Member
+### Become a Member
 
 PK services like live maps, alerts, and community require free membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
 There are 2 membership types:
