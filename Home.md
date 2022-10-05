@@ -38,29 +38,32 @@ See [Getting Started](./1-Getting-Started) guide
 
 ## Web
 [<img src="https://user-images.githubusercontent.com/41926716/193961035-4755d74f-27c3-4438-8e6a-9760456597fd.jpeg" alt="login" width="200"/>](https://beta.pkradar.com)<br>
-[Web Login](https://beta.pkradar.com)
+<https://beta.pkradar.com>
 
 [Guide](./2-Web) - New interface crash course for current members<br> 
-[FAQ](https://github.com/pkradar/wiki-repo/wiki/2-Web#FAQ)<br>
+[Web FAQ](./2-Web#FAQ)<br>
 
 ## Alerts
-[Alerts page](./3-Alerts)<br>
-[FAQ](./3-Alerts#FAQ)<br>
+[Alerts Guide](./3-Alerts)<br>
+[Alerts FAQ](./3-Alerts#FAQ)<br>
 
 ## Links
-
-#### Current
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
+#### Current
+
 [Web βeta](https://beta.pkradar.com)<br>
+[Areas Scanned](https://fences.pkradar.com/) (Fences)<br>
 [Discord Invite](https://discord.gg/9eJDEedtfz)<br>
 [Project Board](https://github.com/users/mattlesnake/projects/3/views/2)<br>
-[Areas Scanned](https://fences.pkradar.com/)<br>
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)
 
 <details><summary>Old</summary>
 <p>
 
-#### Phasing out Oct 2022
+#### Phasing out
+Through October 2022 we're shifting to a unified site for all areas.<br>
+**<https://phokingmaps.com> => <https://pkradar.com>**
+
 [Alerts Config](https://alerts.phokingmaps.com/)<br>
 [Asheboro](https://asheboro.phokingmaps.com/)<br>
 [CAM (Cary Apex Morrisville)](https://cam.phokingmaps.com/)<br>
