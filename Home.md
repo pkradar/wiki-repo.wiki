@@ -10,7 +10,7 @@ Our systems help earn the most for their time and effort.<br>
 We strive to run best-in-class **live game news services** for members.
 
 > PK Services are **news** valued for vast, timely, accurate, detailed, and exclusive information.<br>
-> Most features are free. Some require Premium membership available via Patreon.
+> Please review and follow the [Terms & Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)<br>
 
 ## Getting Started
 
@@ -36,11 +36,13 @@ See [Getting Started](./1-Getting-Started) guide
 </p>
 </details>
 
+> Most features are free. Some require Premium membership available via Patreon.
+
 ## Web
 [<img src="https://user-images.githubusercontent.com/41926716/193961035-4755d74f-27c3-4438-8e6a-9760456597fd.jpeg" alt="login" width="200"/>](https://beta.pkradar.com)<br>
 <https://beta.pkradar.com>
 
-[Guide](./2-Web) - New interface crash course for current members<br> 
+[Guide](./2-Web) - Crash course for the new Web interface<br> 
 [Web FAQ](./2-Web#FAQ)<br>
 
 ## Alerts
@@ -49,6 +51,8 @@ See [Getting Started](./1-Getting-Started) guide
 
 ## Links
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
+[Terms and Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)
+
 #### Current
 
 [Web βeta](https://beta.pkradar.com)<br>
