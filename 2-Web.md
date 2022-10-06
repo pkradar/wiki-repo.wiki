@@ -161,3 +161,13 @@ Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
 </p>
 </details>
 
+<details><summary>If a quest is labeled "AR task" does that mean I need to already have the AR task or not?</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/194392371-0dfa6a23-94a1-43b4-8ac1-ac67c05bb252.jpeg" alt="ar/non-ar quests" width="250"/><br>
+(Green) `AR Task` means one must have an AR Task while spinning the stop for the **Unova Stone**.<br>
+(Yellow) `No AR` means one ***must not have an AR Task*** while spinning the stop for the **500 Stardust**.<br>
+
+
+</p>
+</details>
