@@ -152,7 +152,7 @@ Remember to grant PK Radar location permissions in your browser<br>
 </p>
 </details>
 
-<details><summary>How do I turn off PvP, Hundo... entirely?</summary>
+<details><summary>How do I turn off PvP, Hundo... in the filters?</summary>
 <p>
 
 Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
@@ -168,6 +168,14 @@ Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
 (Green) `AR Task` means one must have an AR Task while spinning the stop for the **Unova Stone**.<br>
 (Yellow) `No AR` means one ***must not have an AR Task*** while spinning the stop for the **500 Stardust**.<br>
 
+
+</p>
+</details>
+
+<details><summary>If a task is both AR and non AR, I should be able to get both right?<br>I spun with AR task and got it.<br>Then spun again without AR but didn't get any new task</summary>
+<p>
+
+[<img src="https://user-images.githubusercontent.com/41926716/194400244-dbbd56f9-c319-48bc-a2b7-c7dc6f082c2c.png" alt="ar/non-ar quests" width="500"/>](https://gamerant.com/pokemon-go-complete-guide-field-research/)<br>
 
 </p>
 </details>
