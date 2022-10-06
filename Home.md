@@ -10,7 +10,7 @@ Our systems help earn the most for their time and effort.<br>
 We strive to run best-in-class **live game news services** for members.
 
 > PK Services are **news** valued for vast, timely, accurate, detailed, and exclusive information.<br>
-> Please review and follow the [Terms & Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)<br>
+> Please review and follow the [Terms and Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)<br>
 
 ## Getting Started
 
@@ -53,7 +53,7 @@ See [Getting Started](./1-Getting-Started) guide
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
 [Terms and Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)
 
-#### Current
+#### Active
 
 [Web βeta](https://beta.pkradar.com)<br>
 [Areas Scanned](https://fences.pkradar.com/) (Fences)<br>
@@ -61,7 +61,7 @@ See [Getting Started](./1-Getting-Started) guide
 [Project Board](https://github.com/users/mattlesnake/projects/3/views/2)<br>
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)
 
-<details><summary>Old</summary>
+<details><summary>Phasing out and Deprecated</summary>
 <p>
 
 #### Phasing out
