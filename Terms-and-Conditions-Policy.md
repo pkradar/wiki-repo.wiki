@@ -1,6 +1,4 @@
-# Terms and Conditions Policy
-
-## Services
+# Services
 PK Services are ***news*** valued for directly sourced, vast, timely, accurate, and detailed information.<br>
 Content is exclusive to our sites and shall not be reposted without expressed written consent.
 
@@ -8,7 +6,7 @@ By accessing or using PK Services and Sites, you acknowledge and agree that you 
 
 PK Services are not affiliated with The Pokemon Company or Niantic Labs.
 
-## Community
+# Community
 In the spirit of fair play and in the interest of community safety, please observe these rules:
 
 - **I.** Do not harass your fellow trainers. Negative behavior toward others will also not be tolerated. Offensive user names are exploiting the spirit of this rule.
