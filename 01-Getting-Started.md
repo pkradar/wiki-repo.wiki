@@ -80,9 +80,9 @@ General features are outlined here, but better updated on [Patreon](https://www.
 
 See the Patreon for your area for more current info:<br>
 [PK Radar - Main](https://www.patreon.com/bePatron?u=40614053)<br>
-[Asheboro](https://www.patreon.com/pkmapsasheboro)<br>
-[Cabarrus](https://www.patreon.com/)<br>
-[Greensboro](https://www.patreon.com/pkmapsgreensboro)
+[Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
+[Cabarrus](https://www.patreon.com/bePatron?u=46744652)<br>
+[Greensboro](https://www.patreon.com/bePatron?u=57804409)
 
 ## Signing Up
 
