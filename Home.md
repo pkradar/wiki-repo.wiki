@@ -10,7 +10,7 @@ Our systems help earn the most for their time and effort.<br>
 We strive to run best-in-class **live game news services** for members.
 
 > PK Services are **news** valued for vast, timely, accurate, detailed, and exclusive information.<br>
-> Please review and follow the [Terms and Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)<br>
+> Please review and follow the [Terms and Conditions](./Terms-and-Conditions)<br>
 
 ## Getting Started
 
@@ -18,9 +18,9 @@ We strive to run best-in-class **live game news services** for members.
 <p>
 
 ### Guide
-[<img src="https://user-images.githubusercontent.com/41926716/193962195-c930ba96-0c17-4910-81cd-9ea37ed120c3.png" alt="getting started snap" width="250"/>](./1-Getting-Started)
+[<img src="https://user-images.githubusercontent.com/41926716/193962195-c930ba96-0c17-4910-81cd-9ea37ed120c3.png" alt="getting started snap" width="250"/>](./01-Getting-Started)
 
-See [Getting Started](./1-Getting-Started) guide
+See [Getting Started](./01-Getting-Started) guide
 
 </p>
 </details>
@@ -43,15 +43,15 @@ See [Getting Started](./1-Getting-Started) guide
 <https://beta.pkradar.com>
 
 [Guide](./2-Web) - Crash course for the new Web interface<br> 
-[Web FAQ](./2-Web#FAQ)<br>
+[Web FAQ](./02-Web#FAQ)<br>
 
 ## Alerts
-[Alerts Guide](./3-Alerts)<br>
-[Alerts FAQ](./3-Alerts#FAQ)<br>
+[Alerts Guide](./03-Alerts)<br>
+[Alerts FAQ](./03-Alerts#FAQ)<br>
 
 ## Links
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
-[Terms and Conditions Policy](https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions-Policy)
+[Terms and Conditions](./Terms-and-Conditions)
 
 #### Active
 
