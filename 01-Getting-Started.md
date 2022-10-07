@@ -16,7 +16,7 @@ There are 2 membership types:
 <details><summary>Community Access</summary>
 <p>
 
-General features are outlined here, but better updated on [Patreon](https://www.patreon.com/phokingmaps) or the [Discord](https://discord.gg/9eJDEedtfz)
+General features are outlined here, but better updated on [Patreon](https://www.patreon.com/bePatron?u=40614053) or the [Discord](https://discord.gg/9eJDEedtfz)
 #### Community Access
 
 
@@ -79,7 +79,7 @@ General features are outlined here, but better updated on [Patreon](https://www.
 </details>
 
 See the Patreon for your area for more current info:<br>
-[PK Radar - Main](https://www.patreon.com/phokingmaps)<br>
+[PK Radar - Main](https://www.patreon.com/bePatron?u=40614053)<br>
 [Asheboro](https://www.patreon.com/pkmapsasheboro)<br>
 [Cabarrus](https://www.patreon.com/)<br>
 [Greensboro](https://www.patreon.com/pkmapsgreensboro)
@@ -96,7 +96,7 @@ Both membership types work. Switch anytime.<br>
 ### Community Access
 Join free via Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
 Instructions in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
-### Subscribe via [Patreon](https://www.patreon.com/phokingmaps)
+### Subscribe via [Patreon](https://www.patreon.com/bePatron?u=40614053)
 Add features and support operations/development<br>
 Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 
