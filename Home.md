@@ -42,7 +42,7 @@ See [Getting Started](./01-Getting-Started) guide
 [<img src="https://user-images.githubusercontent.com/41926716/193961035-4755d74f-27c3-4438-8e6a-9760456597fd.jpeg" alt="login" width="200"/>](https://beta.pkradar.com)<br>
 <https://beta.pkradar.com>
 
-[Guide](./2-Web) - Crash course for the new Web interface<br> 
+[Guide](./02-Web) - Crash course for the new Web interface<br> 
 [Web FAQ](./02-Web#FAQ)<br>
 
 ## Alerts
