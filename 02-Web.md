@@ -1,8 +1,8 @@
 [<img src="https://user-images.githubusercontent.com/41926716/193942161-681abbd7-d99f-4749-97ac-20e04fdebbac.jpeg" alt="hundo" width="400"/>](https://beta.pkradar.com)<br>
 
-**<https://phokingmaps.com> => <https://pkradar.com>**<br>
 This page is written for the new Sept 22 Web GUI.<br>
 The old map sites will be phased out through Oct.<br>
+**<https://phokingmaps.com> --> <https://pkradar.com>**<br>
 
 <details><summary>Key Features</summary>
 <p>
