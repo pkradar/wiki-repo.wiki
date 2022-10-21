@@ -190,14 +190,35 @@ Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
 </p>
 </details>
 
-<details><summary>The map screen got dark, how do I get it back?</summary>
+<details><summary>Somehow my map background changed to black...how do I change it back to normal?</summary>
 <p>
 
-By default the map tiles follow your device's appearance schedule, or `day` and `night` mode.<br>
-One can force `day`, `night` or other tile options in `Settings`.
+By default the map tiles follow your device's appearance schedule _aka_ `day` and `night` mode.<br>
+One can set `day` `night` or other tile options in `Settings`.
 
 <img src="https://user-images.githubusercontent.com/41926716/197099933-232843b8-fd13-40df-89eb-3012a4076ef2.JPEG" alt="settings:tiles" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/197099942-26900725-62a0-40ec-aa8a-3d81248fc563.JPEG" alt="Tile Types" width="250"/><br>
+
+</p>
+</details>
+
+<details><summary>Is there an option turn on the timers for the raids on the map?</summary>
+<p>
+
+Yes<br>
+**Gyms :: Options :: All Gym Timers :: Save**
+
+<img src="https://user-images.githubusercontent.com/41926716/197102467-ea3dec52-caec-4523-8408-cb7a5d38c70b.png" alt="settings:tiles" width="250"/><br>
+
+</p>
+</details>
+
+<details><summary>I was having trouble getting rid of the catch 3 eevee tasks right after event started and then discovered that if you hit the 3 dots you can Exclude that task, which fixed my problem. Great feature!</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/197104508-ec2ed840-1790-4d2a-8665-3244a9993074.png" alt="pop-up dot menu" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/197104332-6186a324-fe44-4bff-9534-22e079122322.png" alt="pop-up selection" width="250"/><br>
+
 
 </p>
 </details>
