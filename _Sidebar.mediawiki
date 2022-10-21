@@ -1,1 +1,1 @@
-<a href="https://www.patreon.com/bePatron?u=40614053" data-patreon-widget-type="become-patron-button">Sponsor us on Patreon!</a>
+<a href="https://www.patreon.com/bePatron?u=40614053" data-patreon-widget-type="become-patron-button">Sponsor me on Patreon!</a>
