@@ -48,7 +48,7 @@ Main screen cheat sheet<br>
 
 ***
 
-<details><summary>Tutorial</summary>
+<details><summary>Built in Tutorials & Help</summary>
 
 <p>
 
@@ -66,7 +66,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Logging In</summary>
+<details><summary>Logging In - The Front Door</summary>
 <p>
 
 ### Login Screen
@@ -79,7 +79,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Searching</summary>
+<details><summary>Searching for items, POIs, etc.</summary>
 <p>
 
 ### Submitting a search
@@ -92,7 +92,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Location</summary>
+<details><summary>What's My Location?</summary>
 <p>
 
 ### Snap-to Current Location
@@ -107,7 +107,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Filters</summary>
+<details><summary>Slider bar filters and ranges</summary>
 <p>
 
 ### Slider Bars
@@ -116,7 +116,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Spawn points</summary>
+<details><summary>Spawn points - Where do mons appear?</summary>
 <p>
 
 ### Spawn points
@@ -126,7 +126,7 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Gym Badges</summary>
+<details><summary>Gym Badges - tracking gym medals</summary>
 <p>
 
 ### Gym Badges
@@ -186,6 +186,18 @@ Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
 <p>
 
 [<img src="https://user-images.githubusercontent.com/41926716/194400244-dbbd56f9-c319-48bc-a2b7-c7dc6f082c2c.png" alt="ar/non-ar quests" width="500"/>](https://gamerant.com/pokemon-go-complete-guide-field-research/)<br>
+
+</p>
+</details>
+
+<details><summary>The map screen got dark, how do I get it back?</summary>
+<p>
+
+By default the map tiles follow your device's appearance schedule, or `day` and `night` mode.<br>
+One can force `day`, `night` or other tile options in `Settings`.
+
+<img src="https://user-images.githubusercontent.com/41926716/197099933-232843b8-fd13-40df-89eb-3012a4076ef2.JPEG" alt="settings:tiles" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/197099942-26900725-62a0-40ec-aa8a-3d81248fc563.JPEG" alt="Tile Types" width="250"/><br>
 
 </p>
 </details>
