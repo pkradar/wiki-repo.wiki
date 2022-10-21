@@ -47,9 +47,9 @@ Main screen cheat sheet<br>
 <img src="https://user-images.githubusercontent.com/41926716/193941146-9d195f29-38ee-44f6-9ad3-73d8b461bf24.JPEG" alt="raid info" width="250"/><br>
 
 ***
+<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="100"/>
 
 <details><summary>Built in Tutorials & Help</summary>
-
 <p>
 
 ### Built-in Tutorial
@@ -66,7 +66,9 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Logging In - The Front Door</summary>
+<img src="https://user-images.githubusercontent.com/41926716/193421250-68905ee5-aad2-4f80-9d58-c1d15c68627c.JPEG" alt="login" width="100"/>
+
+<details><summary>Logging In - Getting in the Front Door</summary>
 <p>
 
 ### Login Screen
@@ -78,6 +80,8 @@ The best stuff is packed in there<br>
 
 </p>
 </details>
+
+<img src="https://user-images.githubusercontent.com/41926716/193944965-cd7c455e-45c5-4a8f-94f1-5c3c284654c2.jpeg" alt="search terms" width="100"/>
 
 <details><summary>Searching for items, POIs, etc.</summary>
 <p>
@@ -91,6 +95,8 @@ The best stuff is packed in there<br>
 
 </p>
 </details>
+
+<img src="https://user-images.githubusercontent.com/41926716/193940750-9d2d1a43-2ade-4f6f-afd9-3b13346872a8.jpeg" alt="location button" width="100"/>
 
 <details><summary>What's My Location?</summary>
 <p>
@@ -107,6 +113,8 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
+<img src="https://user-images.githubusercontent.com/41926716/193938138-6e7317b3-7373-4ec9-a740-bd454ea940e9.jpeg" alt="buttons" width="100"/>
+
 <details><summary>Slider bar filters and ranges</summary>
 <p>
 
@@ -115,6 +123,8 @@ The best stuff is packed in there<br>
 
 </p>
 </details>
+
+<img src="https://user-images.githubusercontent.com/41926716/193969505-5bcbc9a3-21e0-4720-9682-b9347d4ad3e3.JPEG" alt="spawn points" width="100"/>
 
 <details><summary>Spawn points - Where do mons appear?</summary>
 <p>
@@ -126,7 +136,9 @@ The best stuff is packed in there<br>
 </p>
 </details>
 
-<details><summary>Gym Badges - tracking gym medals</summary>
+<img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="100"/>
+
+<details><summary>Gym Badges - tracking your medals</summary>
 <p>
 
 ### Gym Badges
