@@ -49,6 +49,8 @@ See [Getting Started](./01-Getting-Started) guide
 [Alerts Guide](./03-Alerts)<br>
 [Alerts FAQ](./03-Alerts#FAQ)<br>
 
+## Operations
+[Schedules, events, and how stuff works](https://github.com/pkradar/wiki-repo/wiki/04-Operations)
 ## Links
 [Linktr.ee/pkradar](https://linktr.ee/pkradar) - Links to go<br>
 [Terms and Conditions](./Terms-and-Conditions)
