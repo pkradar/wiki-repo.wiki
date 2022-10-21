@@ -133,11 +133,9 @@ The best stuff is packed in there<br>
 #### Setting a gym's badge
 <img src="https://user-images.githubusercontent.com/41926716/193973848-029deec3-96f7-41ed-859f-6b9ac5aa1a9a.JPEG" alt="buttons" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974059-22dde6e1-e8fb-45b9-a58e-4a9dfa3cd986.JPEG" alt="buttons" width="250"/><br>
-
-***
-
-#### Checking all badges in user profile
 <img src="https://user-images.githubusercontent.com/41926716/193974107-15f02b8b-f2bd-4256-b675-8884d122b975.JPEG" alt="buttons" width="250"/><br>
+***
+#### Checking all badges via user profile
 <img src="https://user-images.githubusercontent.com/41926716/193974607-79f79646-abf7-4109-a055-b29ffe1ae0b9.JPEG" alt="buttons" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="250"/><br>
 
