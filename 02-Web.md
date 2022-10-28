@@ -264,3 +264,26 @@ Yes<br>
 
 </p>
 </details>
+
+<details><summary>How do we exclude Zorua from the map. Its IVs are different for each user.</summary>
+<p>
+
+### Excluding mons with variable IVs like Ditto and Zorua
+Zorua has just been released in PoGo! It will appear disguised as your current buddy on the map as a random spawn and will transform into Zorua when caught. These Zorua spawns are unique to each Trainer (like an incense spawn) so if someone catches a hundo, other people cannot catch it. 
+
+[Zorua announcement](https://pokemongolive.com/post/halloween-zorua)
+
+Any mon can be excluded from the map in its menu.<br>
+* To remove an individual spawn select `Hide`
+* To stop showing all spawns of a mon select `Exclude`
+
+> To see that mon again enable it:<br>
+`Menu` => `Pokemon` => `Advanced`
+
+<img src="https://user-images.githubusercontent.com/41926716/198737822-003603f9-979f-4f2b-be31-e995e1fb1929.jpeg" alt="pop-up dot menu" width="500"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/198737149-a38a8c31-3a09-4131-b63f-83d43eef96ad.jpeg" alt="pop-up dot menu" width="500"/><br>
+***
+
+</p>
+</details>
+
