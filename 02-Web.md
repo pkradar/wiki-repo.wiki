@@ -12,25 +12,23 @@ The old map sites will be phased out through Oct.<br>
 **<https://phokingmaps.com> --> <https://pkradar.com>**<br>
 
 <details><summary>Key Features</summary>
-> Convert to table
-
 <p>
 
 [αlpha Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1017907245637455914)<br>
 [βeta Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1024796955328659598)<br>
 
-#### Runtime
+### Runtime
 * Designed for devices - New language runs Faster, Cooler, & Less batt
 * Less logins/logouts
 
-#### Cleaner interface
+### Cleaner interface
 * Zones - Stop hopping sites, seamlessly scroll between cities/areas
 * Integrated Alerts config - *Goodbye Alerts site*
 * Native PvP
 * Help and Tutorials
 * Highly configurable
 
-#### Content
+### Content
 * 2x Quests - Both (non)AR quests for Pokestops
 * Spawn points
 * Realtime fences
@@ -53,37 +51,40 @@ Main screen cheat sheets<br>
 <p>
 
 <img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="250"/><br>
-> Check out the tutorial on initial login<br>
-The best stuff is packed in there<br>
 
 ***
 
-#### Revisiting the tutorial
+### Revisiting the tutorial
 <img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="tutorial_menu_00" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193968573-376c3122-3cb1-41b3-9ee9-855604d22be3.jpeg" alt="tutorial_menu_00" width="250"/><br>
 
 </p>
 </details>
 
+> Check out the tutorial on initial login<br>
+The best stuff is packed in there<br>
 
 ## Login
-<img src="https://user-images.githubusercontent.com/41926716/193421250-68905ee5-aad2-4f80-9d58-c1d15c68627c.JPEG" alt="login" width="100"/>
+<img src="https://user-images.githubusercontent.com/41926716/198727778-f1b4a32c-2579-4b3a-8bde-52cd3df1ede7.jpeg" alt="login" width="100"/>
 
 <details><summary>To log in</summary>
 <p>
 
 
 <img src="https://user-images.githubusercontent.com/41926716/193421250-68905ee5-aad2-4f80-9d58-c1d15c68627c.JPEG" alt="login" width="250"/><br>
-##### Credentials
+### Credentials
 <img src="https://user-images.githubusercontent.com/41926716/193876412-3a55561f-0aba-40cc-bf77-ae828dd8ede0.jpeg" alt="authenticate" width="250"/><br>
-##### Authorization
+### Authorization
 <img src="https://user-images.githubusercontent.com/41926716/193421542-72af2222-b635-456e-b930-cd127dba6793.JPEG" alt="authorize server" width="250"/><br>
 
 </p>
 </details>
 
+> Language selection affects menus only.<br>
+Text content initially available in American English.
+
 ## Stops
-<img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="100"/>
+<img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="200"/>
 
 <details><summary>Select what to display</summary>
 <p>
@@ -104,6 +105,7 @@ The best stuff is packed in there<br>
 
 <img src="https://user-images.githubusercontent.com/41926716/193940750-9d2d1a43-2ade-4f6f-afd9-3b13346872a8.jpeg" alt="location button" width="250"/><br>
 > Remember to permit your browser and this site to user your location information.
+***
 #### Enable Permissions
 <img src="https://user-images.githubusercontent.com/41926716/193940846-f6c16007-7d20-4097-b389-30b6255ca0cd.jpeg" alt="authorize permission" width="250"/><br>
 * [Configuring most browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
@@ -114,7 +116,7 @@ The best stuff is packed in there<br>
 </details>
 
 ## Filter Sliders
-<img src="https://user-images.githubusercontent.com/41926716/198721597-251e73b0-cb0f-4481-9ba3-c74d4404a4cb.jpeg" alt="buttons" width="100"/>
+<img src="https://user-images.githubusercontent.com/41926716/198721597-251e73b0-cb0f-4481-9ba3-c74d4404a4cb.jpeg" alt="buttons" width="200"/>
 
 <details><summary>Set ranges, hundos | #1's | zeros, or disable groups</summary>
 <p>
@@ -182,9 +184,11 @@ To find frequently occurring items see [Stops](#Stops)
 Remember to grant PK Radar location permissions in your browser<br>
 [Enable Location Permissions in your Browser](#enable-permissions)<br>
 
-[Most Browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
-[Google Instructions](https://support.google.com/chrome/answer/142065?hl=en)<br>
-[Chrome iOS Specific](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br>
+* [Most Browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
+* [Google Instructions](https://support.google.com/chrome/answer/142065?hl=en)<br>
+* [Chrome iOS Specific](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br>
+
+> Also see [Location](#Location)
 ***
 
 </p>
@@ -194,7 +198,9 @@ Remember to grant PK Radar location permissions in your browser<br>
 <p>
 
 Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
-<img src="https://user-images.githubusercontent.com/41926716/193937754-83f31723-e1b9-4147-ab40-fee0881fb19c.jpeg" alt="buttons" width="250"/> 
+<img src="https://user-images.githubusercontent.com/41926716/193937754-83f31723-e1b9-4147-ab40-fee0881fb19c.jpeg" alt="buttons" width="250"/> <br>
+
+> Also see [Filter Sliders](#Filter-Sliders)
 ***
 
 </p>
@@ -223,11 +229,15 @@ Set the range of any filter to 1 ... 100 (min ... max) to disable.<br>
 <details><summary>Somehow my map background changed to black...how do I change it back to normal?</summary>
 <p>
 
-By default the map tiles follow your device's appearance schedule _aka_ `day` and `night` mode.<br>
-One can set `day` `night` or other tile options in `Settings`.
+By default the map tiles follow your device's appearance schedule aka _day and night_ modes.<br>
+One can set _day, night,_ or other tile options here:<br>
+`Menu` => `Settings` => `Tile Servers` => `<Current Setting>` 
 
-<img src="https://user-images.githubusercontent.com/41926716/197099933-232843b8-fd13-40df-89eb-3012a4076ef2.JPEG" alt="settings:tiles" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/197099942-26900725-62a0-40ec-aa8a-3d81248fc563.JPEG" alt="Tile Types" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/197099933-232843b8-fd13-40df-89eb-3012a4076ef2.JPEG" alt="settings:tiles" width="500"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/197099942-26900725-62a0-40ec-aa8a-3d81248fc563.JPEG" alt="Tile Types" width="500"/><br>
+> `Auto` or "Device Schedule" adjusts if your device automatically changes modes.<br>
+Other options are static and are unaffected by time or device setting.
+
 ***
 
 </p>
@@ -237,7 +247,7 @@ One can set `day` `night` or other tile options in `Settings`.
 <p>
 
 Yes<br>
-**Gyms :: Options :: All Gym Timers :: Save**
+`Gyms` => `Options` => `All Gym Timers` => `Save`
 
 <img src="https://user-images.githubusercontent.com/41926716/197102467-ea3dec52-caec-4523-8408-cb7a5d38c70b.png" alt="settings:tiles" width="250"/><br>
 ***
