@@ -116,7 +116,7 @@ The best stuff is packed in there<br>
 ## Filter Sliders
 <img src="https://user-images.githubusercontent.com/41926716/198721597-251e73b0-cb0f-4481-9ba3-c74d4404a4cb.jpeg" alt="buttons" width="100"/>
 
-<details><summary>Set ranges, #1's, or disable groups</summary>
+<details><summary>Set ranges, hundos | #1's | zeros, or disable groups</summary>
 <p>
 
 <img src="https://user-images.githubusercontent.com/41926716/193938138-6e7317b3-7373-4ec9-a740-bd454ea940e9.jpeg" alt="buttons" width="400"/>
@@ -171,8 +171,6 @@ To find frequently occurring items see [Stops](#Stops)
 
 </p>
 </details>
-
-****
 
 # FAQ
 
