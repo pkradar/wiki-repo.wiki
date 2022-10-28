@@ -126,6 +126,26 @@ Text content initially available in American English.
 </p>
 </details>
 
+## Filter specific mons
+
+<img src="https://user-images.githubusercontent.com/41926716/198739223-84767cec-9d69-4ff7-841f-a218feb5766c.jpeg" alt="buttons" width="100"/>
+
+<details><summary>3 Dot Menus</summary>
+<p>
+
+Any mon (like Zorua) can be excluded from the map in its menu.<br>
+* To remove an individual spawn select `Hide`
+* To stop showing all spawns of a mon select `Exclude`
+
+> To see that mon again enable it:<br>
+`Menu` => `Pokemon` => `Advanced`
+
+<img src="https://user-images.githubusercontent.com/41926716/198737822-003603f9-979f-4f2b-be31-e995e1fb1929.jpeg" alt="pop-up dot menu" width="500"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/198737149-a38a8c31-3a09-4131-b63f-83d43eef96ad.jpeg" alt="pop-up dot menu" width="500"/><br>
+
+</p>
+</details>
+
 ## Spawn Points
 <img src="https://user-images.githubusercontent.com/41926716/193969505-5bcbc9a3-21e0-4720-9682-b9347d4ad3e3.JPEG" alt="spawn points" width="100"/>
 
@@ -268,20 +288,13 @@ Yes<br>
 <details><summary>How do we exclude Zorua from the map. Its IVs are different for each user.</summary>
 <p>
 
-### Excluding mons with variable IVs like Ditto and Zorua
-Zorua has just been released in PoGo! It will appear disguised as your current buddy on the map as a random spawn and will transform into Zorua when caught. These Zorua spawns are unique to each Trainer (like an incense spawn) so if someone catches a hundo, other people cannot catch it. 
+Zorua has just been released in PoGo! It will appear disguised as your current buddy on the map as a random spawn and will transform into Zorua when caught.<br>
+These Zorua spawns are unique to each Trainer (like an incense spawn) so if someone catches a hundo, other people cannot catch it. 
 
 [Zorua announcement](https://pokemongolive.com/post/halloween-zorua)
 
-Any mon can be excluded from the map in its menu.<br>
-* To remove an individual spawn select `Hide`
-* To stop showing all spawns of a mon select `Exclude`
-
-> To see that mon again enable it:<br>
-`Menu` => `Pokemon` => `Advanced`
-
-<img src="https://user-images.githubusercontent.com/41926716/198737822-003603f9-979f-4f2b-be31-e995e1fb1929.jpeg" alt="pop-up dot menu" width="500"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/198737149-a38a8c31-3a09-4131-b63f-83d43eef96ad.jpeg" alt="pop-up dot menu" width="500"/><br>
+> Zorua or any mon can be custom removed from the map.<br>
+See [#filter-specific-mons](#filter-specific-mons)
 ***
 
 </p>
