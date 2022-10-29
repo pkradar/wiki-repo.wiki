@@ -1,2 +1,3 @@
+### Sponsor this project
 [<img src="https://github.githubassets.com/images/modules/site/icons/funding_platforms/patreon.svg" alt="Sponsor me on Patreon!" width="25"/>](https://www.patreon.com/bePatron?u=40614053)
-[Sponsor me on Patreon!](https://www.patreon.com/bePatron?u=40614053)
+[patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
