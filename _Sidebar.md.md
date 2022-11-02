@@ -1,16 +1,16 @@
-# PK Radar
+## PK Radar
 
-## Home
+### Home
 
-## Getting Started
+### Getting Started
 
-## Web
+### Web
 
-## Alerts
+### Alerts
 
-## Operations
+### Operations
 
-## Terms and Conditions
+### Terms and Conditions
 
 ### Funding
 [<img src="https://github.githubassets.com/images/modules/site/icons/funding_platforms/patreon.svg" alt="Sponsor me on Patreon!" width="15"/>](https://www.patreon.com/bePatron?u=40614053)
