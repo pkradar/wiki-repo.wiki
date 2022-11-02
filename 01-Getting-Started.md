@@ -97,7 +97,7 @@ Instructions in [#get-started](https://discord.com/channels/739865703561035778/1
 
 > Either membership type works. Switch anytime.<br>
 
-### B. Subscribe via [Patreon](https://www.patreon.com/bePatron?u=40614053)
+### B. [Patreon](https://www.patreon.com/bePatron?u=40614053) Subscription
 Add features and support operations/development<br>
 Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 
