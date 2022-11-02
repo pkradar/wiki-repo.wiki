@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 1. [Become a member](https://discord.gg/9eJDEedtfz) on the PK Radar Discord server
 1. [Login](https://beta.pkradar.com) with your Discord account
@@ -8,16 +8,16 @@
 > The majority of features are free for members but **_are not free to run_**<br>
 > Please contribute via Patreon to support continued operation and development
 
-### Become a Member
+## Become a Member
 
-PK services like live maps, alerts, and community require free membership on our Discord server ([invite](https://discord.gg/9eJDEedtfz))<br>
+PK services like live maps, alerts, and community require free membership on the PK Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
 There are 2 membership types:
 
 <details><summary>Community Access</summary>
 <p>
 
 General features are outlined here, but better updated on [Patreon](https://www.patreon.com/bePatron?u=40614053) or the [Discord](https://discord.gg/9eJDEedtfz)
-#### Community Access
+### Community Access
 
 
 1. [Current Areas](https://fences.pkradar.com) for your local Discord Server
@@ -48,7 +48,7 @@ General features are outlined here, but better updated on [Patreon](https://www.
 <details><summary>Subscriber Access</summary>
 <p>
 
-#### Subscriber Access
+### Subscriber Access
 > New, exclusive, and resource intensive features support PK Radar's health via your subscription
 1. Discord direct message alerts
    - Customizable 24/7
@@ -79,28 +79,29 @@ General features are outlined here, but better updated on [Patreon](https://www.
 </details>
 
 See the Patreon for your area for more current info:<br>
-[PK Radar - Main](https://www.patreon.com/bePatron?u=40614053)<br>
+[PK Radar (main)](https://www.patreon.com/bePatron?u=40614053)<br>
 [Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
 [Cabarrus](https://www.patreon.com/bePatron?u=46744652)<br>
 [Greensboro](https://www.patreon.com/bePatron?u=57804409)
 
 ## Signing Up
 
-Both membership types work. Switch anytime.<br>
-
-> Services require verified membership on our server<br>
+Services require verified membership on the PK Radar Discord server<br>
 
 > Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
 > Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
 
-### Community Access
+### A. Community Access
 Join free via Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
 Instructions in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
-### Subscribe via [Patreon](https://www.patreon.com/bePatron?u=40614053)
+
+> Either membership type works. Switch anytime.<br>
+
+### B. Subscribe via [Patreon](https://www.patreon.com/bePatron?u=40614053)
 Add features and support operations/development<br>
 Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 
-To enable features link your Discord and Patreon accounts if you haven't already.
+> To enable features, remember to link your Discord and Patreon accounts.
 
 <details><summary>Linking Patreon and Discord accounts</summary>
 <p>
