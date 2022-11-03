@@ -103,10 +103,13 @@ Join via [Patreon](https://www.patreon.com/phokingmaps)<br>
 
 > To enable features, remember to link your Discord and Patreon accounts.
 
-<details><summary>Linking Patreon and Discord accounts</summary>
-<p>
+## Help
 
 ### Linking Patreon and Discord Accounts
+
+<details><summary>More</summary>
+<p>
+
 Based on the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
 
 1. Log into Patreon<br>
