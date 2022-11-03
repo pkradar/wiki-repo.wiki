@@ -1,4 +1,4 @@
-[<img src="https://user-images.githubusercontent.com/41926716/197091726-75955be1-8c17-4e72-b5fb-add4225c6a5b.JPEG" alt="hundo" width="600"/>](https://pkradar.com)<br>
+[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="600"/>](https://pkradar.com)<br>
 
 > Screens shown may differ from the live site.<br>
 Some features only available to elevated accounts.
@@ -45,12 +45,12 @@ Main screen cheat sheets<br>
 <img src="https://user-images.githubusercontent.com/41926716/193941146-9d195f29-38ee-44f6-9ad3-73d8b461bf24.JPEG" alt="raid info" width="250"/><br>
 
 ## Built-in Tutorial
-<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="100"/>
+<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="200"/>
 
 <details><summary>First time and revisiting</summary>
 <p>
 
-<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="500"/><br>
 
 ***
 
@@ -65,13 +65,12 @@ Main screen cheat sheets<br>
 The best stuff is packed in there<br>
 
 ## Login
-<img src="https://user-images.githubusercontent.com/41926716/198727778-f1b4a32c-2579-4b3a-8bde-52cd3df1ede7.jpeg" alt="login" width="100"/>
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://pkradar.com)
 
 <details><summary>To log in</summary>
 <p>
 
-
-<img src="https://user-images.githubusercontent.com/41926716/193421250-68905ee5-aad2-4f80-9d58-c1d15c68627c.JPEG" alt="login" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/199818626-c34f8f9e-04bf-46ab-9ac2-687a4f08ac9c.JPEG" alt="login" width="500"/><br>
 ### Credentials
 <img src="https://user-images.githubusercontent.com/41926716/193876412-3a55561f-0aba-40cc-bf77-ae828dd8ede0.jpeg" alt="authenticate" width="250"/><br>
 ### Authorization
@@ -83,22 +82,36 @@ The best stuff is packed in there<br>
 > Language selection affects menus only.<br>
 Text content initially available in American English.
 
-## Stops
-<img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="200"/>
+## Search
+<img src="https://user-images.githubusercontent.com/41926716/199819526-d5d924ab-7fc5-4475-8e77-ccbdb0eb6679.PNG" alt="search types" width="100"/><br>
 
-<details><summary>Select what to display</summary>
+<details><summary>Find stop & gym names, quests & raids</summary>
 <p>
 
-<img src="https://user-images.githubusercontent.com/41926716/198719063-4fb83f05-d7fa-4c0e-a8ae-42153bc64055.JPEG" alt="menu" width="200"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/198718519-1c39730e-73fc-42bc-a9a2-957da2ab2a0b.JPEG" alt="menu-sub-1" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/198718642-c0310647-b805-47ec-a85e-3e4409cd0f61.JPEG" alt="menu-sub-2-help" width="750"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/198718730-8aa41bba-2de1-4f00-a0bc-8863640f12df.JPEG" alt="stops-help" width="750"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/198700395-d2ea3398-13c5-4630-8332-1188ddf89dbb.jpeg" alt="search types" width="300"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193945098-c2ac2c6a-a507-4653-9460-78d129fd50fb.jpeg" alt="search types" width="300"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193944965-cd7c455e-45c5-4a8f-94f1-5c3c284654c2.jpeg" alt="search terms" width="300"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/193945453-5ac114d2-0a1b-40d0-bfad-371ced280183.JPEG" alt="rare results" width="300"/><br>
+> `Search` works best if there are only a few occurances.<br>
+To find frequently occurring items see [Stops](#Stops)
+
+</p>
+</details>
+
+## Custom Alerts
+
+<img src="https://user-images.githubusercontent.com/41926716/199820679-071087a4-ac2a-424b-a5fd-b33a3f385f16.PNG" alt="rare results" width="100"/>
+
+<details><summary>Configuring</summary>
+<p>
+
+[<img src="https://user-images.githubusercontent.com/41926716/199820326-9070b64d-0f52-484c-8300-2bc2a0d1af8b.png" alt="hundo" width="600"/>](../03-Alerts)<br>
 
 </p>
 </details>
 
 ## Location
-<img src="https://user-images.githubusercontent.com/41926716/198720034-2485a6ab-0b07-4aec-897d-8f1fcb252e96.JPEG" alt="location button" width="100"/>
+<img src="https://user-images.githubusercontent.com/41926716/199819339-c5b2cb60-c13b-494f-87ff-9225c8280bf2.PNG" alt="location button" width="100"/>
 
 <details><summary>Snap to device location on map</summary>
 <p>
@@ -111,6 +124,43 @@ Text content initially available in American English.
 * [Configuring most browsers](https://whatismyipaddress.com/enabling-and-disabling-geolocation-on-your-browser)<br>
 * [Google's instructions](https://support.google.com/chrome/answer/142065?hl=en)<br>
 * [Chrome iOS Specific](https://www.howtogeek.com/779703/how-to-turn-on-location-services-on-iphone/)<br>
+
+</p>
+</details>
+
+## Gyms
+
+<img src="https://user-images.githubusercontent.com/41926716/199823210-aabd2900-8ce3-4d25-90a8-936f62392515.png" alt="harmony" width="200"/><br>
+
+<details><summary>Raids, eggs, teams, and free slots</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/199822436-b37b8eab-a12f-4142-a83d-3fc9997f0a69.png" alt="tutorial" width="750"/><br>
+
+</p>
+</details>
+
+## Stops
+<img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="200"/>
+
+<details><summary>Select what to display</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/198719063-4fb83f05-d7fa-4c0e-a8ae-42153bc64055.JPEG" alt="menu" width="200"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/198718519-1c39730e-73fc-42bc-a9a2-957da2ab2a0b.JPEG" alt="menu-sub-1" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/198718642-c0310647-b805-47ec-a85e-3e4409cd0f61.JPEG" alt="menu-sub-2-help" width="750"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/199821554-c19e779a-a632-4b6d-bd70-27cd8ae62bae.png" alt="stops-help" width="750"/><br>
+
+</p>
+</details>
+
+## Mons
+<img src="https://user-images.githubusercontent.com/41926716/199824260-612f6ece-a6c5-4a9a-9db0-a92203b61024.jpeg" alt="stops" width="200"/>
+
+<details><summary>Filtering and selection</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/199824436-f8c652b0-9d56-41cb-8115-95b87bae6159.png" alt="tutorial" width="750"/><br>
 
 </p>
 </details>
@@ -174,22 +224,6 @@ Any mon (like Zorua) can be excluded from the map in its menu.<br>
 <img src="https://user-images.githubusercontent.com/41926716/193974607-79f79646-abf7-4109-a055-b29ffe1ae0b9.JPEG" alt="buttons" width="300"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="500"/><br>
 
-
-</p>
-</details>
-
-## Search
-<img src="https://user-images.githubusercontent.com/41926716/198720216-ad11d0b6-99b9-4cd1-aae4-0cc0d5727931.JPEG" alt="search types" width="100"/><br>
-
-<details><summary>Find stop & gym names, quests & raids</summary>
-<p>
-
-<img src="https://user-images.githubusercontent.com/41926716/198700395-d2ea3398-13c5-4630-8332-1188ddf89dbb.jpeg" alt="search types" width="300"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193945098-c2ac2c6a-a507-4653-9460-78d129fd50fb.jpeg" alt="search types" width="300"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193944965-cd7c455e-45c5-4a8f-94f1-5c3c284654c2.jpeg" alt="search terms" width="300"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193945453-5ac114d2-0a1b-40d0-bfad-371ced280183.JPEG" alt="rare results" width="300"/><br>
-> `Search` works best if there are only a few occurances.<br>
-To find frequently occurring items see [Stops](#Stops)
 
 </p>
 </details>
