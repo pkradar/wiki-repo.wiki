@@ -135,6 +135,7 @@ To find frequently occurring items see [Stops](#Stops)
 <details><summary>Raids, eggs, teams, and free slots</summary>
 <p>
 
+<img src="https://user-images.githubusercontent.com/41926716/199825923-7f6569b3-a523-4b5b-ab85-98854cd4c9f5.png" alt="raid-giratina" width="750"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/199822436-b37b8eab-a12f-4142-a83d-3fc9997f0a69.png" alt="tutorial" width="750"/><br>
 
 </p>
