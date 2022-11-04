@@ -1,6 +1,6 @@
 # Overview
 
-1. [Join](./01-getting-started#membership) the PK Radar Discord server
+1. Become a [member](./01-getting-started#membership) the PK Radar Discord server
 1. Login to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
 1. [Configure](../02-Web#menu) filters and Alerts _(optional)_
 1. Have fun and enjoy!
@@ -14,29 +14,12 @@ graph LR
     C -.-> D(<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Configure</a>)
     D -.-> E((Have Fun!))
     C --> E
-
-
 ```
-
-
-### Membership
+## Membership
 
 There are 2 routes to membership:
-1. [Community Access](./01-getting-started#community-access)
-   * Free core features
-1. [Subscription](./01-getting-started#subscription)
-   * Exclusive rewards for member support
 
-> The majority of features are free for members but **_are not free to run_**<br>
-> If you like my work or regularly find it useful please support via [Patreon](https://www.patreon.com/bePatron?u=40614053)
-
-## Membership Types
-Both types require verified membership on the PK Radar Discord server<br>
-
-> Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
-> Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
-
-### Community Access
+### [Community Access (CA)](./01-getting-started#community-access-signup)
 
 <details><summary>Features</summary>
 <p>
@@ -69,19 +52,18 @@ See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for 
 </p>
 </details>
 
-### Subscription
+> The majority of features are free for members but **_are not free to run_**<br>
+> If you like my work or regularly find it useful please support via [Patreon](https://www.patreon.com/bePatron?u=40614053)
 
-<p>Subscribers are rewarded with the newest, exclusive, and resource intensive features.<br>
-This funding is essential to PK Radar's health.<br>
-Much thanks for your support!</p>
+### [Subscription](./01-getting-started#subscription-signup)
 
-<details><summary>Features</summary>
+<details><summary>CA + Exclusives</summary>
 <p>
 
 > General features are outlined here<br>
 See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
 
-
+1. All [Current Areas](https://fences.pkradar.com)
 1. Discord direct message alerts
    - Customizable 24/7
    - Web GUI or message the bot
@@ -93,11 +75,6 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
      - Quests
      - Invasions
      - Weather
-1. All PK Radar scanned [Areas](https://fences.pkradar.com)
-   - Fences outside your local Discord server
-   - Pioneer10 (P10)
-     - Less frequently updated
-     - Rural and possible future sites
 1. Dual Quests
    - Normal - (AR Scanning task in inventory)
    - Alt - (No AR task held)
@@ -110,6 +87,17 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
 
 </p>
 </details>
+
+> Subscribers are rewarded with the newest, exclusive, and resource intensive features.<br>
+This funding is ***essential*** to PK Radar's health.<br>
+Much thanks for your support!
+
+## Community Access Signup
+
+> Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
+> Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
+
+## Subscription Signup
 
 > Select the Patreon for your area to support local scanning:<br>
 [Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
