@@ -234,7 +234,7 @@ Any mon (like Zorua) can be excluded from the map in its menu.<br>
 # Troubleshooting
 This section contains procedures that are commonly used when approaching a problem.
 
-> Remember to back up your configuration if it's complex or time consuming to setup.
+> Remember to [backup your settings](./02-Web#backup) if it's complex or time consuming to setup.
 
 ## Backup
 
