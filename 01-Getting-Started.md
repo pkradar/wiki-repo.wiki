@@ -7,14 +7,11 @@
 
 ```mermaid
 graph LR
-    A((Discord<br/>Account)) -->|New| G(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Account</a>)
-    A --> |Existing| B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
-        G --> B;
+    A((Discord<br/>Account)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
     B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
-    C -.-> D(<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Configure</a>)
-    D -.-> E((Have Fun!))
-    C --> E
+    C --> E((Have Fun!))
 ```
+
 ## Membership
 
 There are 2 routes to membership:
@@ -94,6 +91,17 @@ Much thanks for your support!
 
 ## Community Access Signup
 
+
+```mermaid
+graph LR
+    A((Discord<br/>Account)) -->|New| G(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Account</a>)
+    A --> |Existing| B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+        G --> B;
+    B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
+    C -.-> D(<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Configure</a>)
+    D -.-> E((Have Fun!))
+    C --> E
+```
 > Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
 > Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
 
@@ -107,9 +115,18 @@ Much thanks for your support!
 
 ## Signing Up
 
-
-
 ### A. Community Access
+
+```mermaid
+graph LR
+    A((Discord<br/>Account)) -->|New| G(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Account</a>)
+    A --> |Existing| B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+        G --> B;
+    B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
+    C -.-> D(<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Configure</a>)
+    D -.-> E((Have Fun!))
+```
+
 Join free via Discord ([invite](https://discord.gg/9eJDEedtfz))<br>
 Instructions in [#get-started](https://discord.com/channels/739865703561035778/1003768919489790093)<br>
 
