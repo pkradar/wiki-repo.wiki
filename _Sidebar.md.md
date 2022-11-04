@@ -3,6 +3,9 @@
 ### [Getting Started](./01-Getting-Started)
 
 ### [Web](./02-Web)
+* [New GUI](./02-Web#learning-the-new-interface)
+* [Troubleshooting](./02-Web#Troubleshooting) 
+* [FAQ](./02-Web#faq)
 
 ### [Alerts](./03-Alerts)
 
