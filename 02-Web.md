@@ -82,6 +82,7 @@ The best stuff is packed in there<br>
 > Language selection affects menus only.<br>
 Text content initially available in American English.
 
+# Menu
 ## Search
 <img src="https://user-images.githubusercontent.com/41926716/199819526-d5d924ab-7fc5-4475-8e77-ccbdb0eb6679.PNG" alt="search types" width="100"/><br>
 
@@ -166,6 +167,8 @@ To find frequently occurring items see [Stops](#Stops)
 </p>
 </details>
 
+# Config
+
 ## Filter Sliders
 <img src="https://user-images.githubusercontent.com/41926716/198721597-251e73b0-cb0f-4481-9ba3-c74d4404a4cb.jpeg" alt="buttons" width="200"/>
 
@@ -225,6 +228,69 @@ Any mon (like Zorua) can be excluded from the map in its menu.<br>
 <img src="https://user-images.githubusercontent.com/41926716/193974607-79f79646-abf7-4109-a055-b29ffe1ae0b9.JPEG" alt="buttons" width="300"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="500"/><br>
 
+</p>
+</details>
+
+# Troubleshooting
+This section contains procedures that are commonly used when approaching a problem.
+
+> Remember to back up your configuration if it's complex or time consuming to setup.
+
+## Backup
+
+<details><summary>Procedure</summary>
+<p>
+
+1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
+1. _Expand_ `Settings` at the bottom<br><br><img src="https://user-images.githubusercontent.com/41926716/200001515-7426bf50-5ed5-49d7-94fb-7c417289c929.JPEG" alt="menu-settings" width="250"/><br><br>
+1. _Scroll down_ then _click_ `EXPORT`<br><br><img src="https://user-images.githubusercontent.com/41926716/200002161-e0e23b49-ff30-4a71-ac41-3ec773a70e34.JPEG" alt="menu-settings-export" width="250"/><br>
+1. _Save_ the file somewhere safe on your system
+
+</p>
+</details>
+
+## Restore
+
+<details><summary>Procedure</summary>
+<p>
+
+1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
+1. _Expand_ `Settings` at the bottom<br><br><img src="https://user-images.githubusercontent.com/41926716/200001515-7426bf50-5ed5-49d7-94fb-7c417289c929.JPEG" alt="menu-settings" width="250"/><br><br>
+1. _Scroll down_ then _click_ `IMPORT`<br><br><img src="https://user-images.githubusercontent.com/41926716/200003312-c0ad05d0-cda2-4ec6-8eb2-c6de646ba1b8.JPEG" alt="menu-settings-import" width="250"/><br>
+1. The page will reload with the restored settings
+
+</p>
+</details>
+
+## Reset
+Resetting the config is the quickest way to get things working again.
+
+> Remember to **[backup your settings](./02-Web#Backup)** before resetting to defaults!
+
+### Sitewide Reset
+
+<details><summary>Procedure</summary>
+<p>
+
+1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
+1. _Expand_ `Settings` at the bottom<br><br><img src="https://user-images.githubusercontent.com/41926716/200001515-7426bf50-5ed5-49d7-94fb-7c417289c929.JPEG" alt="menu-settings" width="250"/><br><br>
+1. _Scroll down_ then _click_ `RESET FILTERS`<br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200004810-190eaaee-5d66-42f3-a841-c7aee0317634.JPEG" alt="menu-settings-RESET" width="250"/><br>
+1. ***All menu settings will be cleared*** and the page will reload with **default** settings
+
+> Remember to **[backup your settings](./02-Web#Backup)** before resetting to defaults!
+
+</p>
+</details>
+
+### Option Configuration Reset
+
+<details><summary>Procedure</summary>
+<p>
+
+1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
+
+*Coming soon...*
 
 </p>
 </details>
