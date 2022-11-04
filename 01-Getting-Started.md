@@ -1,8 +1,8 @@
 # Overview
 
-1. Use an existing Discord Account
-1. Pick a [membership type](./01-getting-started#membership) and join the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(The Server invite will create a Discord account if needed)
-1. Login to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
+1. Use an existing [Discord](https://discord.com) account
+1. _Pick_ a [membership type](./01-getting-started#membership) and _join_ the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
+1. _Login_ to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
 1. Have fun and enjoy!
 
 ```mermaid
