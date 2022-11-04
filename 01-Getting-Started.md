@@ -119,7 +119,7 @@ An admin will briefly ask a couple questions before granting membership.<br><br>
 1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 1. Take the built-in [tutorial](./02-Web#built-in-tutorial) _(Optional)_
-1. Continue on to [configure](./02-Web#config) the way you like or get started with the [web primer](./02-Web#learning-the-new-interface) _(Optional)_<br>
+1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface) _(Optional)_<br>
 
 ## Subscription Signup
 
