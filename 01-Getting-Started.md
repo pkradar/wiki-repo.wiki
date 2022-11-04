@@ -1,6 +1,6 @@
 # Overview
 
-1. Use an existing [Discord](https://discord.com) account
+1. Use an existing [Discord](https://discord.com/register) account
 1. _Pick_ a [membership type](./01-getting-started#membership) and _join_ the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
 1. _Login_ to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
 1. Have fun and enjoy!
@@ -11,17 +11,17 @@ graph LR
     B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     C --> E((Have Fun!))
 ```
-
 ## Membership
 
-There are 2 routes to membership:
+Pick a membership type to join the PK Discord server.<br>
+Either works and can be switched at any time.
 
-### [Community Access (CA)](./01-getting-started#community-access-signup)
-
+### [Community Access](./01-getting-started#community-access-signup)
+Community Access (CA) is free for members and meant to help build community with the basics.
 <details><summary>Features</summary>
 <p>
 
-> General features are outlined here.<br>
+> Features are fluid with new ones being added regularly.<br>
 See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for more current info.
 
 1. [Current Areas](https://fences.pkradar.com) for your local Discord Server
@@ -49,12 +49,12 @@ See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for 
 </p>
 </details>
 
-> The majority of features are free for members but **_are not free to run_**<br>
+> The majority of features are free for members but ***are not free to run***<br>
 > If you like my work or regularly find it useful please support via [Patreon](https://www.patreon.com/bePatron?u=40614053)
 
 ### [Subscription](./01-getting-started#subscription-signup)
 
-<details><summary>CA + Exclusives</summary>
+<details><summary>CA + Exclusive Features</summary>
 <p>
 
 > General features are outlined here<br>
@@ -86,24 +86,40 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
 </details>
 
 > Subscribers are rewarded with the newest, exclusive, and resource intensive features.<br>
-This funding is ***essential*** to PK Radar's health.<br>
+Their funding is ***essential*** to PK Radar's health.<br>
 Much thanks for your support!
+
+# Sign up
 
 ## Community Access Signup
 
+<details><summary>Diagram</summary>
+<p>
 
 ```mermaid
 graph LR
-    A((Discord<br/>Account)) -->|New| G(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Account</a>)
-    A --> |Existing| B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
-        G --> B;
-    B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
-    C -.-> D(<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Configure</a>)
-    D -.-> E((Have Fun!))
-    C --> E
+    A((Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
+    A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
+    C --> B
+    B --> E(<a href='https://www.pkradar.com'>pkradar.com</a>)
+    E -.-> F((<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Config</a>))
 ```
-> Discord hosts servers for clubs, communities, and gaming groups like PK Radar<br>
-> Sign up for a [free Discord account](https://discord.com/register) if necessary<br>
+
+</p>
+</details>
+
+1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
+1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br>
+(click `Register` if a new account is needed.)<br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200081559-67e210e0-cf5a-4679-8dd3-8267b9b304cd.jpeg" alt="register-new-account" width="250"/><br>
+1. _Introduce yourself_ in `#register-here`.<br>
+_Post_ your Game Profile and _say_ Hello.<br>
+An admin will briefly ask a couple questions before granting membership.<br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200082736-d16ee5d7-8ee7-40b1-ba45-efadb72e5e00.jpeg" alt="pogo-profile" width="250"/><br>
+1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
+1. Take the built-in [tutorial](./02-Web#built-in-tutorial) _(Optional)_
+1. Continue on to [configure](./02-Web#config) the way you like or get started with the [web primer](./02-Web#learning-the-new-interface) _(Optional)_<br>
 
 ## Subscription Signup
 
@@ -113,9 +129,6 @@ graph LR
 [Greensboro](https://www.patreon.com/bePatron?u=57804409)<br>
 [PK Radar (main)](https://www.patreon.com/bePatron?u=40614053)
 
-## Signing Up
-
-### A. Community Access
 
 ```mermaid
 graph LR
