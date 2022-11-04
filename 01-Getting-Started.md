@@ -10,10 +10,11 @@ graph LR
     A((Discord<br/>Account)) -->|New| G(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Account</a>)
     A --> |Existing| B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
         G --> B;
-    B --> C(<a href='https://pkradar.com'>pkradar.com</a>)
+    B --> C(<a href='https://www.pkradar.com'>www.pkradar.com</a>)
     C -.-> D(<a href='./02-Web#menu'>Configure</a>)
-    D -.-> E((Have Fun!!!))
+    D -.-> E((Have Fun!))
     C --> E
+
 
 ```
 
