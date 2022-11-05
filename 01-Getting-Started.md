@@ -1,11 +1,11 @@
 # Overview
 Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
-> Discord is a freely available service that hosts communities from gaming/coding/school groups and even professional offices.
+> Discord is a freely available service that hosts communities from gaming/coding/school groups to professional offices.
 
 This page steps users through the on-boarding process.<br>
 
 ### Basic Steps
-1. _Login_ to or _create_ a [Discord](https://discord.com/register) account
+1. _Login_ or _create_ a [Discord](https://discord.com/register) account
 1. _Pick_ a [membership type](./01-getting-started#membership) and _join_ the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
 1. _Login_ to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
 1. Have fun and enjoy!
@@ -107,7 +107,6 @@ Much thanks for your support!
 
 ## Community Access Signup
 
-### Flow
 ```mermaid
 graph LR
     A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
@@ -128,12 +127,12 @@ An admin will run a quick check before granting membership.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200082736-d16ee5d7-8ee7-40b1-ba45-efadb72e5e00.jpeg" alt="pogo-profile" width="250"/><br>
 1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
-#### Optional steps
+#### Further steps
 1. Take the built-in [tutorial](./02-Web#built-in-tutorial)
 1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface)
 
 ## Subscription Signup
-### Flow
+
 ```mermaid
 graph LR
     A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> PK Radar <br/> Invite</a>)
@@ -164,8 +163,9 @@ _Click_ `Register` if a new account is needed.<br><br>
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
-> After linking Patreon to Discord the PK Alerts bot will send a greeting message.<br>
-Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive PK Alerts.
+After linking Patreon & Discord the PK Alerts bot will send a greeting message.<br>
+* Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive PK Alerts.<br>
+* Alerts can also be [configured here](./02-Web#custom-alerts) without the greeting message.
 
 > Patreon membership automatically grants PK Discord membership.<br>
 Posting in `#register-here` not required but it's still fun!
