@@ -68,7 +68,7 @@ See [Getting Started](./01-Getting-Started) guide
 
 #### Phasing out
 Through October 2022 we're shifting to a unified site for all areas.<br>
-**<https://phokingmaps.com> => <https://pkradar.com>**
+**<https://www.phokingmaps.com> => <https://www.pkradar.com>**
 
 [Alerts Config](https://alerts.phokingmaps.com/)<br>
 [Asheboro](https://asheboro.phokingmaps.com/)<br>
