@@ -93,7 +93,7 @@ Much thanks for your support!
 
 ## Community Access Signup
 
-### Flow Diagram
+### Signup Flow
 ```mermaid
 graph LR
     A((Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
@@ -104,9 +104,10 @@ graph LR
 ```
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
-1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br>
-(click `Register` if a new account is needed.)<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/200081559-67e210e0-cf5a-4679-8dd3-8267b9b304cd.jpeg" alt="register-new-account" width="250"/><br>
+1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/><br><br>
+_Click_ `Register` if a new account is needed.<br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
 1. _Introduce_ yourself in `#register-here`.<br>
 _Post_ your Game Profile and _say_ Hello.<br>
 An admin will run a quick check before granting membership.<br><br>
