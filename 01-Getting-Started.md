@@ -89,13 +89,11 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
 Their funding is ***essential*** to PK Radar's health.<br>
 Much thanks for your support!
 
-# Sign up
+# Signup
 
 ## Community Access Signup
 
-<details><summary>Diagram</summary>
-<p>
-
+### Flow Diagram
 ```mermaid
 graph LR
     A((Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
@@ -105,16 +103,13 @@ graph LR
     E -.-> F((<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Config</a>))
 ```
 
-</p>
-</details>
-
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
 1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br>
 (click `Register` if a new account is needed.)<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200081559-67e210e0-cf5a-4679-8dd3-8267b9b304cd.jpeg" alt="register-new-account" width="250"/><br>
-1. _Introduce yourself_ in `#register-here`.<br>
+1. _Introduce_ yourself in `#register-here`.<br>
 _Post_ your Game Profile and _say_ Hello.<br>
-An admin will briefly ask a couple questions before granting membership.<br><br>
+An admin will run a quick check before granting membership.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200082736-d16ee5d7-8ee7-40b1-ba45-efadb72e5e00.jpeg" alt="pogo-profile" width="250"/><br>
 1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
