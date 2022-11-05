@@ -12,7 +12,7 @@ This page steps users through the on-boarding process.<br>
 
 ```mermaid
 graph LR
-    A((Discord<br/>Account)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
     B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     C --> E((Have Fun!))
 ```
@@ -21,9 +21,15 @@ Reach out through [Linktr.ee/pkradar](https://linktr.ee/pkradar) if there are is
 
 ## Membership
 
-Pick a membership type to join the PK Discord server.<br>
-Either works and can be switched at any time.
-
+Pick a membership path below to join the PK Discord server.<br>
+Either works and can be switched anytime.
+```mermaid
+graph LR
+    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+    B --> |Community Access| C(<a href='https://www.pkradar.com'>pkradar.com</a>)
+    B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Add <br/> Subscription <br/> Features</a>)
+    D --> C
+```
 ### [Community Access](./01-getting-started#community-access-signup)
 Community Access (CA) is free for members and meant to help build community with the basics.
 <details><summary>Features</summary>
@@ -104,7 +110,7 @@ Much thanks for your support!
 ### Flow
 ```mermaid
 graph LR
-    A((Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
     B --> E(<a href='https://www.pkradar.com'>pkradar.com</a>)
@@ -113,7 +119,7 @@ graph LR
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
 1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/><br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
 1. _Introduce_ yourself in `#register-here`.<br>
@@ -123,33 +129,37 @@ An admin will run a quick check before granting membership.<br><br>
 1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 #### Optional steps
-1. Take the built-in [tutorial](./02-Web#built-in-tutorial) _(Optional)_
-1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface) _(Optional)_<br>
+1. Take the built-in [tutorial](./02-Web#built-in-tutorial)
+1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface)
 
 ## Subscription Signup
 ### Flow
 ```mermaid
 graph LR
-    A((Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> PK Radar <br/> Invite</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
-    B --> E(<a href='https://www.pkradar.com'>pkradar.com</a>)
-    E -.-> F((<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#menu'>Config</a>))
+    B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Subscribe <br/> via <br/> Patreon</a>)
+    D --> E(<a href='https://github.com/pkradar/wiki-repo/wiki/01-Getting-Started#linking-patreon-and-discord-accounts'>Link <br> Accounts</a>)
+    E --> F(<a href='https://www.pkradar.com'>pkradar.com</a>)
+    F -.-> G((<a href='https://github.com/pkradar/wiki-repo/wiki/02-Web#config'>Config</a>))
+    
 ```
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules.
 1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="invite-accept" width="250"/><br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
 1. _Select_ the Patreon for your area to support local scanning:<br>
+[PK Radar (main)](https://www.patreon.com/bePatron?u=40614053)<br>
 [Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
 [Cabarrus](https://www.patreon.com/bePatron?u=46744652)<br>
 [Greensboro](https://www.patreon.com/bePatron?u=57804409)<br>
-[PK Radar (main)](https://www.patreon.com/bePatron?u=40614053)
+
 1. _Select_ a tier<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093578-362171bc-2443-4ac2-b0b3-db6d6847ace9.png" alt="patreon-tier" width="250"/>](https://www.patreon.com/bePatron?u=40614053)<br><br>
-1. _Complete_ the Patreon enrollment process<br>
+1. _Complete_ the Patreon enrollment process.<br>
 1. [_Link_ your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
