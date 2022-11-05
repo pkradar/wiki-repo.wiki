@@ -1,13 +1,15 @@
 # Overview
-Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
-> Discord is a freely available service that hosts communities from gaming/coding/school groups to professional offices.
+Welcome and thanks for checking out PK Radar!<br>
+<br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="700"/>](https://discord.gg/9eJDEedtfz)<br><br>
 
 This page steps users through the on-boarding process.<br>
+Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
+> Discord is a freely available service that hosts communities from gaming/coding/school groups to the workplace.
 
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
 1. _Pick_ a [membership type](./01-getting-started#membership) and _join_ the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
-1. _Login_ to [pkradar.com](https://pkradar.com) with your [Discord](https://discord.gg/9eJDEedtfz) account
+1. _Login_ to [pkradar.com](https://pkradar.com) with your Discord account
 1. Have fun and enjoy!
 
 ```mermaid
