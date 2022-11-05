@@ -1,4 +1,4 @@
-[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="600"/>](https://pkradar.com)<br>
+[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="600"/>](https://www.pkradar.com)<br>
 
 > Screens shown may differ from the live site.<br>
 Some features only available to elevated accounts.
@@ -9,7 +9,7 @@ Some features only available to elevated accounts.
 >This page is written for the new Sept '22 Web GUI.<br>
 The old map sites will be phased out through Oct.<br>
 
-**<https://phokingmaps.com> --> <https://pkradar.com>**<br>
+**<https://phokingmaps.com> --> <https://www.pkradar.com>**<br>
 
 <details><summary>Key Features</summary>
 <p>
@@ -65,7 +65,7 @@ Main screen cheat sheets<br>
 The best stuff is packed in there<br>
 
 ## Login
-[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://pkradar.com)
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
 <details><summary>To log in</summary>
 <p>
