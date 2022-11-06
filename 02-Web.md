@@ -238,6 +238,8 @@ This section contains procedures that are commonly used when approaching a probl
 
 ## Backup
 
+<img src="https://user-images.githubusercontent.com/41926716/200002161-e0e23b49-ff30-4a71-ac41-3ec773a70e34.JPEG" alt="menu-settings-export" width="125"/>
+
 <details><summary>Procedure</summary>
 <p>
 
@@ -250,7 +252,7 @@ This section contains procedures that are commonly used when approaching a probl
 </details>
 
 ## Restore
-
+<img src="https://user-images.githubusercontent.com/41926716/200003312-c0ad05d0-cda2-4ec6-8eb2-c6de646ba1b8.JPEG" alt="menu-settings-import" width="125"/>
 <details><summary>Procedure</summary>
 <p>
 
@@ -267,10 +269,13 @@ Resetting the config is the quickest way to get things working again.
 
 > Remember to **[backup your settings](./02-Web#Backup)** before resetting to defaults!
 
-### Sitewide Reset
+### Sitewide Filter Reset
+<img src="https://user-images.githubusercontent.com/41926716/200189486-9a32a05b-0c89-4cfb-8c9f-d4680508af93.JPEG" alt="menu-settings-RESET-FILTERS-all" width="125"/>
 
 <details><summary>Procedure</summary>
 <p>
+
+> Remember to **[backup your settings](./02-Web#Backup)** before resetting to defaults!
 
 1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
 1. _Expand_ `Settings` at the bottom<br><br><img src="https://user-images.githubusercontent.com/41926716/200001515-7426bf50-5ed5-49d7-94fb-7c417289c929.JPEG" alt="menu-settings" width="250"/><br><br>
@@ -291,6 +296,8 @@ Filters can be reset for individual submenus without clearing the whole configur
 
 <details><summary>Procedure</summary>
 <p>
+
+> Remember to **[backup your settings](./02-Web#Backup)** before resetting to defaults!
 
 1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
 1. _Expand_ `Gyms`|`Pokestops`|`Pokemon` then _click_ `OPTIONS`<br><br><img src="https://user-images.githubusercontent.com/41926716/200188761-563b20ac-ad11-4a7b-905f-54a98fae7253.PNG" alt="menu-settings" width="250"/><br><br>
