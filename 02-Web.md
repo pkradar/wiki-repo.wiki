@@ -285,12 +285,17 @@ Resetting the config is the quickest way to get things working again.
 
 ### Option Configuration Reset
 
+<img src="https://user-images.githubusercontent.com/41926716/200188898-807c397e-3e67-47e4-8132-92056873e05f.PNG" alt="menu-settings-RESET" width="250"/>
+
+Filters can be reset for individual submenus without clearing the whole configuration.
+
 <details><summary>Procedure</summary>
 <p>
 
 1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
-
-*Coming soon...*
+1. _Expand_ `Gyms`|`Pokestops`|`Pokemon` then _click_ `OPTIONS`<br><br><img src="https://user-images.githubusercontent.com/41926716/200188761-563b20ac-ad11-4a7b-905f-54a98fae7253.PNG" alt="menu-settings" width="250"/><br><br>
+1. _Click_ `RESET` or <img src="https://user-images.githubusercontent.com/41926716/200188498-764f7278-fa75-49ab-b353-e68a9b15d4fc.png" alt="menu-options" width="25"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200188655-ccb589bd-5fd2-435a-aec8-4f8d8e7a5e11.PNG" alt="menu-settings-RESET" width="250"/><br><br><img src="https://user-images.githubusercontent.com/41926716/200188845-d3133566-bacf-4d41-9ce3-5637e26ca965.png" alt="menu-settings-RESET-icon" width="250"/>
 
 </p>
 </details>
