@@ -1,6 +1,6 @@
 # Overview
 Welcome and thanks for checking out PK Radar!<br>
-<br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="700"/>](https://discord.gg/9eJDEedtfz)<br><br>
+<br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="500"/>](https://discord.gg/9eJDEedtfz)<br><br>
 
 This page steps users through the on-boarding process.<br>
 Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
