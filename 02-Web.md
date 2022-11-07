@@ -6,10 +6,10 @@ Some features only available to elevated accounts.
 
 # Background
 
->This page is written for the new Sept '22 Web GUI.<br>
-The old map sites will be phased out through Oct.<br>
+>This page is written for the new Oct '22 Web GUI.<br>
+Old map sites will be phased out through Nov.<br>
 
-**<https://phokingmaps.com> --> <https://www.pkradar.com>**<br>
+**[phokingmaps.com](https://phokingmaps.com) --> [pkradar.com](https://www.pkradar.com)**<br>
 
 <details><summary>Key Features</summary>
 <p>
@@ -47,12 +47,8 @@ Main screen cheat sheets<br>
 ## Built-in Tutorial
 <img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="200"/>
 
-<details><summary>First time and revisiting</summary>
+<details><summary>Repeat Tutorial</summary>
 <p>
-
-<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="500"/><br>
-
-***
 
 ### Revisiting the tutorial
 <img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="tutorial_menu_00" width="250"/><br>
