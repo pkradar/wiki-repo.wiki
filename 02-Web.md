@@ -165,6 +165,21 @@ To find frequently occurring items see [Stops](#Stops)
 
 # Config
 
+## Fence Overlays
+<img src="https://user-images.githubusercontent.com/41926716/200654904-791a0d27-cf99-4869-bfcb-14c6b1f76bea.PNG" alt="area-overlays" width="200"/>
+
+<details><summary>Toggle Display</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/200655324-a6d543ad-7a92-4338-8865-cd66cf3047a9.JPEG" alt="menu" width="400"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200655916-fc561ec6-1586-4943-95f6-c3d3783ca15e.JPEG" alt="scan-areas" width="400"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200656203-e0588db0-7dfb-4939-b5b1-986444108cce.JPEG" alt="scan-areas-toggle" width="400"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/200656300-83bed0cd-b7e9-44dc-b077-1e1ef4745a97.PNG" alt="no-scan-areas" width="400"/><br>
+
+</p>
+</details>
+
+
 ## Filter Sliders
 <img src="https://user-images.githubusercontent.com/41926716/198721597-251e73b0-cb0f-4481-9ba3-c74d4404a4cb.jpeg" alt="buttons" width="200"/>
 
@@ -211,15 +226,23 @@ Any mon (like Zorua) can be excluded from the map in its menu.<br>
 ## Gym Badges
 <img src="https://user-images.githubusercontent.com/41926716/198721986-b843eb4a-1349-46ab-bc50-ca389311d409.jpeg" alt="buttons" width="100"/>
 
-<details><summary>Tracking medals and counts</summary>
+#### Setting a gym's badge
+
+<details><summary>Add badge</summary>
 <p>
 
-#### Setting a gym's badge
 <img src="https://user-images.githubusercontent.com/41926716/193973848-029deec3-96f7-41ed-859f-6b9ac5aa1a9a.JPEG" alt="buttons" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974059-22dde6e1-e8fb-45b9-a58e-4a9dfa3cd986.JPEG" alt="buttons" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974107-15f02b8b-f2bd-4256-b675-8884d122b975.JPEG" alt="buttons" width="250"/><br>
-***
-#### Checking all badges via user profile
+
+</p>
+</details>
+
+#### See Current Badges
+
+<details><summary>User Profile</summary>
+<p>
+
 <img src="https://user-images.githubusercontent.com/41926716/198719063-4fb83f05-d7fa-4c0e-a8ae-42153bc64055.JPEG" alt="menu" width="200"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974607-79f79646-abf7-4109-a055-b29ffe1ae0b9.JPEG" alt="buttons" width="300"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/193974673-c59d1b8d-fd6c-4cb3-8a9a-7e2f706dc865.JPEG" alt="buttons" width="500"/><br>
