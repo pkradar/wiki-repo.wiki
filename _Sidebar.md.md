@@ -11,6 +11,9 @@
 * [FAQ](./02-Web#faq)
 
 ### [Alerts](./03-Alerts)
+* [Channels](./03-Alerts#channel)
+* [FAQ](./03-Alerts#faq)
+  - [Discord help](./03-Alerts#discord-help-and-links)
 
 ### [Operations](./04-Operations)
 
