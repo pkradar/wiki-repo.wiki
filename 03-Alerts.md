@@ -1,16 +1,52 @@
 # Alerts
-Coming soon.... 
 
 ## Overview
 
 ## Types
 
 ### Channel
+Channel alerts are preconfigured by admins for popular choices to get players up and running quickly. Common channels are for 100% IVs, big magikarp, unowns, etc.<br>
+To use simply turn on notifications for that channel.<br>
+
+<img src="https://user-images.githubusercontent.com/41926716/202067323-d48ad43d-aa90-4eba-8751-30836677e0a5.PNG" alt="big-fish-notification" width="250"/><br>
+
+<details><summary>Big magikarp example</summary>
+<p>
+
+1. _Scroll_ through the PK Radar text channels to find `#rdu-big-fish`.<br>
+<img src="https://user-images.githubusercontent.com/41926716/202063046-e13fe7bf-161e-4dff-9017-1893189f4a30.PNG" alt="channel-scroll" width="250"/><br><br>
+1.  _Long press_ or _Right click_ `#rdu-big-fish`.<br>
+<img src="https://user-images.githubusercontent.com/41926716/202062292-3ebe7b2e-64f9-4198-90fa-e0e21c7928c8.PNG" alt="big-fish-channel" width="250"/><br><br>
+1. _Select_ `Notification Settings`<br>
+<img src="https://user-images.githubusercontent.com/41926716/202062448-5b110244-afb1-4ec4-86bc-c4a38ee9cb6b.PNG" alt="notification settings" width="250"/><br><br>
+1. _Select_ `All Notifications` then `Close`.<br>
+<img src="https://user-images.githubusercontent.com/41926716/202063465-8ea7fa22-3f53-4988-8c23-e0e90e323137.PNG" alt="all-notifications" width="250"/><br><br>
+
+The next magikarp found in RDU over 13.13kg will appear as an alert on devices logged into this Discord account.
+
+> Some users have multiple Discord accounts. To avoid confusion make sure to **use the same login** for Discord Apps as the PK Radar web map.<br>
+Ensure Notifications are enabled on your device for the Discord app.
+
+> See also:<br>
+[Discord's Channel Notification guide](https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101#h_570c11eb-b007-4e7c-8ae8-77515ea40c6a)<br>
+[Alerts FAQ](./03-Alerts#FAQ)
+
+</p>
+</details>
 
 ### Direct Message
+
 
 ## Setup
 
 ## Configuration
 
 ## FAQ
+
+[Discord Notifications 101](https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101)<br>
+
+[Mobile App Notifications](https://support.discord.com/hc/en-us/articles/218892547--Mobile-Notifications-Settings-101)<br>
+
+[How do I stop `@everyone` mentions from select servers?](https://support.discord.com/hc/en-us/articles/215253148-How-do-I-stop-everyone-mentions-from-select-servers-)
+
+[How do I mute and disable notifications for specific channels?](https://support.discord.com/hc/en-us/articles/209791877-How-do-I-mute-and-disable-notifications-for-specific-channels-)
