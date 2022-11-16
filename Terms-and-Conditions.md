@@ -6,15 +6,16 @@ Fair Use - Activity is limited to personal gameplay on our sites. Activity shall
 
 By accessing or using PK Services and Sites, you acknowledge and agree that you have read, understand, and agree to be bound by this Terms & Conditions Policy.<br>If you do not agree to these Terms, please do not access or use PK Services and Sites.
 
-PK Services are not affiliated with The Pokemon Company or Niantic Labs.
+PK services are not affiliated with The Pokemon Company or Niantic Labs.
 
 # Community
 In the spirit of fair play and in the interest of community safety, please observe these rules:
 
-- **I.** Do not harass your fellow trainers. Negative behavior toward others will also not be tolerated. Offensive user names are exploiting the spirit of this rule.
-- **II.** Chat spamming, inappropriate "jokes" and repeated swearing are not allowed.
-- **III.** Use common sense. ***Be kind to others.*** Breaking the spirit of a rule will be treated just like the violation of it.
-- **IV.** PK Services run by the grace of contributions. Those posting content obtained here to other venues jeopardize the health of the Service. Do not do this.
-
+1. Do not harass your fellow trainers. Negative behavior toward others will also not be tolerated. Offensive user names are exploiting the spirit of this rule.<br>
+1. Chat spamming, inappropriate "jokes" and repeated swearing are not allowed.<br>
+1. Use common sense. ***Be kind to others.*** Breaking the spirit of a rule will be treated just like the violation of it.<br>
+1. This Discord runs by the grace of contributions. Those posting content obtained here to other venues jeopardize the health of PK Radar. Do not do this. It's mostly free anyway.<br>
+1. Fair Use - Activity is limited to personal gameplay on our sites. Inappropriate activity shall not degrade the performance or experience for the community. Do not resell, scrape, forward, or exploit any content.<br>
+1. No advertising without explicit, expressed, written consent of an admin.<br>
 
 We reserve the right to enable limits, mute, ban, or remove access temporarily or permanently for violations.
