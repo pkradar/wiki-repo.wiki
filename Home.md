@@ -1,8 +1,7 @@
 <img src="https://user-images.githubusercontent.com/41926716/193716680-d6722533-312c-4e14-9888-8504fe5fa64a.png" alt="login" width="200"/><br>
 # PK Radar - _More than maps_
-Pilots navigate a dynamic real-time world.<br>
-When last minute warnings won't do they use **live radar**.<br>
-<br>***Shouldn't you?***
+Pilots navigate a dynamic real-time world with **live radar**.<br>
+***Shouldn't you?***
 
 ## Mission
 PK Radar aims to give our PoGO Trainers the edge.<br>
