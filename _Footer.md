@@ -1,4 +1,4 @@
-> [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) is appreciated or discussed in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
+> Leave [Feedback](https://forms.gle/MXSEiwraLejyk7wn9) or discuss in [#ideas-and-questions](https://discord.com/channels/739865703561035778/879444347840499852)
 
 By accessing or using PK Services and Sites, you acknowledge and agree that you have read, understand, and agree to be bound by our [Terms and Conditions](./Terms-and-Conditions). If you do not agree to these Terms, please do not access or use PK Services and Sites.
 
