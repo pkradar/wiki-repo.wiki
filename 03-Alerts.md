@@ -43,6 +43,7 @@ Ensure Notifications are enabled on your device for the Discord app.
 
 ## FAQ
 
+### Discord help and links
 [Discord Notifications 101](https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101)<br>
 
 [Mobile App Notifications](https://support.discord.com/hc/en-us/articles/218892547--Mobile-Notifications-Settings-101)<br>
