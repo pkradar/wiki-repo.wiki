@@ -41,18 +41,29 @@ Old map sites will be phased out through Nov.<br>
 # Learning the new interface
 ## Main
 Main screen cheat sheets<br>
-<img src="https://user-images.githubusercontent.com/41926716/197095163-635f6af9-cf70-49ef-a360-01b42af9f9f8.JPEG" alt="buttons" width="250"/> 
-<img src="https://user-images.githubusercontent.com/41926716/193941146-9d195f29-38ee-44f6-9ad3-73d8b461bf24.JPEG" alt="raid info" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/204155694-d5fa39d7-d1d1-4337-883e-0d163204eb45.JPEG" alt="buttons" width="250"/> 
+<img src="https://user-images.githubusercontent.com/41926716/204155715-398cbea2-5d99-41a1-a8a3-9950837a6c39.JPEG" alt="raid info" width="250"/><br>
 
 ## Built-in Tutorial
-<img src="https://user-images.githubusercontent.com/41926716/193938604-486da0bc-b5ac-46e2-a09d-7a07345c1b89.JPEG" alt="tutorial" width="200"/>
+<img src="https://user-images.githubusercontent.com/41926716/204156614-4f6b34f9-81cf-4943-a0b0-b26e556ce1ea.JPEG" alt="tutorial" width="200"/>
 
-<details><summary>Repeat Tutorial</summary>
+<details><summary>Finding the tutorial</summary>
 <p>
 
-### Revisiting the tutorial
-<img src="https://user-images.githubusercontent.com/41926716/193882948-e242c020-a293-43f7-baf2-bda509387cc3.PNG" alt="tutorial_menu_00" width="250"/><br>
-<img src="https://user-images.githubusercontent.com/41926716/193968573-376c3122-3cb1-41b3-9ee9-855604d22be3.jpeg" alt="tutorial_menu_00" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="find_tutorial_menu_00" width="250"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/204156788-c9afb42d-7714-47ca-b41e-f02a3c1f7e1a.JPEG" alt="find_tutorial_menu_01" width="250"/><br>
+
+</p>
+</details>
+
+<details><summary>Tutorial Screens</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/204156889-1dfdb2d6-332f-4d08-9207-21a49c3ab42b.PNG" alt="tutorial_menu_00" width="250"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/204156904-b3e0f8b2-3d54-4259-ba59-ae0c172a1eec.PNG" alt="tutorial_menu_01" width="250"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/204157004-397b38a9-044c-43d6-b455-1642cd245fdc.PNG" alt="tutorial_menu_02" width="250"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/204157019-07457c63-aef9-49ab-95fa-71a1b37b02a4.PNG" alt="tutorial_menu_03" width="250"/><br><br>
+<img src="https://user-images.githubusercontent.com/41926716/204157041-01180d2f-4a7b-4bf4-8050-eefd946dddf1.PNG" alt="tutorial_menu_04" width="250"/><br><br>
 
 </p>
 </details>
