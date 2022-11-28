@@ -161,6 +161,8 @@ To find frequently occurring items see [Stops](#Stops)
 </details>
 
 ## Nests
+Parks and other public areas can become nests in the game.<br>
+See [How Nests Work](https://ccev.github.io/nestwatcher/understanding-mechanics/nests-in-pogo.html) to learn how nests are determined.<br>
 
 <img src="https://user-images.githubusercontent.com/41926716/204332715-d485c150-b868-4ed5-81b4-d0bcb892e7b3.JPEG" alt="nests-menu" width="200"/><br>
 
