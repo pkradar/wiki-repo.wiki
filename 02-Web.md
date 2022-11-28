@@ -161,18 +161,18 @@ To find frequently occurring items see [Stops](#Stops)
 </details>
 
 ## Nests
-Parks and other public areas can become nests in the game.<br>
-See [How Nests Work](https://ccev.github.io/nestwatcher/understanding-mechanics/nests-in-pogo.html) to learn how nests are determined.<br>
+Parks and other public areas sometimes have a dominant spawn, or Nest.<br>
+See [How Nests Work](https://ccev.github.io/nestwatcher/understanding-mechanics/nests-in-pogo.html) to learn how they're determined.<br>
 
 <img src="https://user-images.githubusercontent.com/41926716/204332715-d485c150-b868-4ed5-81b4-d0bcb892e7b3.JPEG" alt="nests-menu" width="200"/><br>
 
-<details><summary>View the nests</summary>
+<details><summary>Enable Nests</summary>
 <p>
 
-1. _Click_ the `Hamburger menu`<br><img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="menu-button" width="250"/><br><br>
-1. _Click_ `Nests`<br><img src="https://user-images.githubusercontent.com/41926716/204337548-3fcf4fb3-03dc-44e2-9403-9a18268cf3de.JPEG" alt="nests-menu-00" width="250"/><br><br>
-1. _Set_ `Pokemon` and `Polygons`<br><img src="https://user-images.githubusercontent.com/41926716/204338004-51e36d88-4ed6-4800-8015-ad8bb7f5b311.JPEG" alt="nests-menu-01" width="250"/><br><br>
-1. Done!<br><img src="https://user-images.githubusercontent.com/41926716/204338461-fdb04e8f-221d-4411-b90a-8e54baa0c738.JPEG" alt="nests-menu-02" width="250"/><br><br>
+1. _Click_ the `Hamburger menu`<br><br><img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="menu-button" width="250"/><br><br>
+1. _Click_ `Nests`<br><br><img src="https://user-images.githubusercontent.com/41926716/204337548-3fcf4fb3-03dc-44e2-9403-9a18268cf3de.JPEG" alt="nests-menu-00" width="250"/><br><br>
+1. _Set_ `Pokemon` and `Polygons`<br><br><img src="https://user-images.githubusercontent.com/41926716/204338004-51e36d88-4ed6-4800-8015-ad8bb7f5b311.JPEG" alt="nests-menu-01" width="250"/><br><br>
+1. Done!<br><br><img src="https://user-images.githubusercontent.com/41926716/204338461-fdb04e8f-221d-4411-b90a-8e54baa0c738.JPEG" alt="nests-menu-02" width="250"/><br><br>
 
 </p>
 </details>
