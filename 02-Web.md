@@ -90,6 +90,17 @@ The best stuff is packed in there<br>
 Text content initially available in American English.
 
 # Menu
+## Main Menu Hamburger
+<img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="hamburger" width="250"/><br><br>
+
+<details><summary>Example menu</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/204335007-8180fb6b-7932-4584-996b-33792f600464.jpeg" alt="main-menu" width="250"/><br><br>
+
+</p>
+</details>
+
 ## Search
 <img src="https://user-images.githubusercontent.com/41926716/199819526-d5d924ab-7fc5-4475-8e77-ccbdb0eb6679.PNG" alt="search types" width="100"/><br>
 
@@ -149,6 +160,23 @@ To find frequently occurring items see [Stops](#Stops)
 </p>
 </details>
 
+## Nests
+
+<img src="https://user-images.githubusercontent.com/41926716/204332715-d485c150-b868-4ed5-81b4-d0bcb892e7b3.JPEG" alt="nests-menu" width="200"/><br>
+
+<details><summary>View the nests</summary>
+<p>
+
+1. _Click_ the `Hamburger menu`<br><img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="menu-button" width="250"/><br><br>
+1. _Click_ `Nests`<br><img src="https://user-images.githubusercontent.com/41926716/204337548-3fcf4fb3-03dc-44e2-9403-9a18268cf3de.JPEG" alt="nests-menu-00" width="250"/><br><br>
+1. _Set_ `Pokemon` and `Polygons`<br><img src="https://user-images.githubusercontent.com/41926716/204338004-51e36d88-4ed6-4800-8015-ad8bb7f5b311.JPEG" alt="nests-menu-01" width="250"/><br><br>
+1. Done!<br><img src="https://user-images.githubusercontent.com/41926716/204338461-fdb04e8f-221d-4411-b90a-8e54baa0c738.JPEG" alt="nests-menu-02" width="250"/><br><br>
+
+</p>
+</details>
+
+> Nest values are _relative_ but not absolute.<br>
+e.g. A higher number like `12.09 spawns/hr` means more frequent spawning than `1.7`, but does not guarantee that actual number.
 ## Stops
 <img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="200"/>
 
