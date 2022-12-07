@@ -179,16 +179,34 @@ See [How Nests Work](https://ccev.github.io/nestwatcher/understanding-mechanics/
 
 > Nest values are _relative_ but not absolute.<br>
 e.g. A higher number like `12.09 spawns/hr` means more frequent spawning than `1.7`, but does not guarantee that actual number.
+
 ## Stops
 <img src="https://user-images.githubusercontent.com/41926716/198718033-9b16099d-7ebe-4713-9b60-3a0a4242d247.jpeg" alt="stops" width="200"/>
 
-<details><summary>Select what to display</summary>
+<details><summary>Display selection</summary>
 <p>
 
 <img src="https://user-images.githubusercontent.com/41926716/198719063-4fb83f05-d7fa-4c0e-a8ae-42153bc64055.JPEG" alt="menu" width="200"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/198718519-1c39730e-73fc-42bc-a9a2-957da2ab2a0b.JPEG" alt="menu-sub-1" width="250"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/198718642-c0310647-b805-47ec-a85e-3e4409cd0f61.JPEG" alt="menu-sub-2-help" width="750"/><br>
 <img src="https://user-images.githubusercontent.com/41926716/199821554-c19e779a-a632-4b6d-bd70-27cd8ae62bae.png" alt="stops-help" width="750"/><br>
+
+</p>
+</details>
+
+### All stops
+
+<img src="https://user-images.githubusercontent.com/41926716/206308038-da4784ef-bf1f-4981-af7d-e25735d7e185.JPEG" alt="stops" width="200"/>
+
+Use this to see POIs (points of interest) on the radar and when they were last scanned.
+
+<details><summary>Turn on all-stops</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/206308231-c3a934ad-923a-4b14-8d07-33973d6ea49b.JPEG" alt="menu" width="500"/><br></br>
+<img src="https://user-images.githubusercontent.com/41926716/206308329-adabe266-59d5-4119-ac4b-cbb2d34e3f26.JPEG" alt="menu-sub-1" width="500"/><br></br>
+<img src="https://user-images.githubusercontent.com/41926716/206308390-e0bbb190-3301-4ae5-a2a0-f57fa9526e73.JPEG" alt="menu-toggle-stops" width="500"/></br><br>
+<img src="https://user-images.githubusercontent.com/41926716/206308535-33708c27-924b-4422-900d-b413fee0a50b.JPEG" alt="stops-help" width="500"/><br>
 
 </p>
 </details>
