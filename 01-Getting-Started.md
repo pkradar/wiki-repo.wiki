@@ -119,7 +119,7 @@ graph LR
 ```
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
-1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
+1. _Click_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
