@@ -5,7 +5,7 @@
 * [Community Access](./01-Getting-Started#community-access-signup)
 * [Subscription Exclusives](./01-Getting-Started#subscription-signup)
 
-### [Web](/02-Web)
+### [Web](./wiki/02-Web)
 * [New GUI](./02-Web#learning-the-new-interface)
 * [Troubleshooting](./02-Web#Troubleshooting) 
 * [FAQ](./02-Web#faq)
