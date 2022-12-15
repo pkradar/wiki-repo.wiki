@@ -1,6 +1,27 @@
 # Alerts
 
 ## Overview
+Alerts are some of the most powerful tools in PK Radar because map data is updated so frequently.<br>
+The Discord app will raise a notification immediately after the trigger condition is met.<br>
+
+> **Simply put -** Tell the bot _What_ and _Where_. Then it'll notify you ***When*** that happens.
+
+Typically alerts are set for spawns but can include:
+* Monsters
+* Raids
+* Quests
+* Invasions
+* Lures
+* Gyms
+
+<img src="https://user-images.githubusercontent.com/41926716/207770345-65e97b78-cd91-4d65-903f-b8b023c73429.JPEG" alt="100iv-notification" width="250"/><br>
+e.g. An alert that triggers on 100iv in RDU shown on a home screen.
+
+## Alert Anatomy
+Alerts can appear anywhere Discord can: Lock Screen, Notification Center, and Banners.
+
+The amount of info shown depends on the notification type. The first two types usually have several lines, but banners are shorter.<br>
+<img src="https://user-images.githubusercontent.com/41926716/207772545-9ef94bcf-1b38-43c7-87b1-c2e005c2f840.JPEG" alt="squirtle-notification" width="250"/><br>
 
 ## Types
 
