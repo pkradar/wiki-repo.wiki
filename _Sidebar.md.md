@@ -1,4 +1,4 @@
-### [Home](./)
+### [[Home|https://github.com/pkradar/wiki-repo/wiki]]
 * [[Links|https://github.com/pkradar/wiki-repo/wiki#links]]
 
 ### [[Getting Started|01-Getting-Started]]
