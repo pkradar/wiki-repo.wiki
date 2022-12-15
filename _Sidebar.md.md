@@ -1,21 +1,21 @@
-### [Home](./wiki)
+### [Home](/wiki)
 * [Links](https://github.com/pkradar/wiki-repo/wiki#links)
 
-### [Getting Started](./wiki/01-Getting-Started)
+### [Getting Started](/wiki/01-Getting-Started)
 * [Community Access](./01-Getting-Started#community-access-signup)
 * [Subscription Exclusives](./01-Getting-Started#subscription-signup)
 
-### [Web](./wiki/02-Web)
+### [Web](/wiki/02-Web)
 * [New GUI](./02-Web#learning-the-new-interface)
 * [Troubleshooting](./02-Web#Troubleshooting) 
 * [FAQ](./02-Web#faq)
 
-### [Alerts](./wiki/03-Alerts)
+### [Alerts](/wiki/03-Alerts)
 * [Channels](./03-Alerts#channel)
 * [FAQ](./03-Alerts#faq)
   - [Discord help](./03-Alerts#discord-help-and-links)
 
-### [Operations](./04-Operations)
+### [Operations](/wiki/04-Operations)
 
 ### [Terms and Conditions](./Terms-and-Conditions)
 
