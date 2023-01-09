@@ -41,10 +41,9 @@ Old map sites will be phased out through Nov.<br>
 # Learning the new interface
 ## Main
 Main screen cheat sheets<br>
-<img src="https://user-images.githubusercontent.com/41926716/204155694-d5fa39d7-d1d1-4337-883e-0d163204eb45.JPEG" alt="main-cheat-sheet" width="250"/> 
+<img src="https://user-images.githubusercontent.com/41926716/204155694-d5fa39d7-d1d1-4337-883e-0d163204eb45.JPEG" alt="main-cheat-sheet" width="250"/>
 <img src="https://user-images.githubusercontent.com/41926716/204155715-398cbea2-5d99-41a1-a8a3-9950837a6c39.JPEG" alt="raid info" width="250"/>
-<img src="https://user-images.githubusercontent.com/41926716/211387252-7881cdf4-5d16-4f2b-9367-3c41788f4b43.JPEG" alt="expand-items" width="250"/> 
-<img src="https://user-images.githubusercontent.com/41926716/211387371-4e42afcb-656e-44de-8f2c-098605ce9c81.JPEG" alt="expanded-items" width="250"/><br>
+<img src="https://user-images.githubusercontent.com/41926716/211387252-7881cdf4-5d16-4f2b-9367-3c41788f4b43.JPEG" alt="expand-items" width="250"/><br>
 
 ## Built-in Tutorial
 <img src="https://user-images.githubusercontent.com/41926716/204156614-4f6b34f9-81cf-4943-a0b0-b26e556ce1ea.JPEG" alt="tutorial" width="200"/>
