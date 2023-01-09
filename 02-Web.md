@@ -211,6 +211,21 @@ Use this to see POIs (points of interest) on the radar and when they were last s
 </p>
 </details>
 
+### Event stops
+
+<img src="https://user-images.githubusercontent.com/41926716/211382185-5e731e97-a7c9-41f2-8602-61fe23f933be.JPEG" alt="stops" width="200"/>
+
+Special events may change behavior of some stops.<br>
+> e.g. Gold coins, Kecleon, etc. 
+
+<details><summary>Filter event stops</summary>
+<p>
+
+<img src="https://user-images.githubusercontent.com/41926716/211382393-8ddbb728-8e34-4a2f-bec1-1a16c6b307dc.JPEG" alt="menu-toggle-event-stops" width="500"/></br><br>
+
+</p>
+</details>
+
 ## Mons
 <img src="https://user-images.githubusercontent.com/41926716/199824260-612f6ece-a6c5-4a9a-9db0-a92203b61024.jpeg" alt="stops" width="200"/>
 
