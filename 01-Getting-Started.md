@@ -8,8 +8,8 @@ Access to PK Radar and its services require authentication through [Discord](htt
 
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
-1. _Pick_ a [membership type](./01-getting-started#membership) and _join_ the [PK Radar Discord server](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
-1. _Login_ to [pkradar.com](https://www.pkradar.com) with your Discord account
+1. _Pick_ a membership type ([community](./01-Getting-Started#community-access)/[patreon](./01-getting-started#subscription)) to _join_ the [PK Radar Discord server (invite)](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
+1. _Login_ to [www.pkradar.com](https://www.pkradar.com) with your Discord account
 1. Have fun and enjoy!
 
 ```mermaid
