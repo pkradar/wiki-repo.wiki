@@ -13,9 +13,11 @@ Currently 3 tiers are available:
 1. Premium - adds Custom DM alerts and more location details.
 1. Philanthropist - for those who want to support the operation and get fun extras like spawn points, advanced access...
 
+**24 Jan 2023** - Free-trials for Premium tier are now available for beta testing.<br>
+See [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
 > More specific tier info [below](./01-Getting-Started#community-access)
 
-> As more powerful features are added in the future these tiers will change.
+> As more powerful features are added in the future these tiers _will_ change.
 
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
