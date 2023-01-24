@@ -6,6 +6,17 @@ This page steps users through the on-boarding process.<br>
 Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
 > Discord is a freely available service that hosts communities from gaming/coding/school groups to the workplace.
 
+#### Membership Tiers in a nutshell
+Currently 3 tiers are available:
+
+1. Community - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
+1. Premium - adds Custom DM alerts and more location details.
+1. Philanthropist - for those who want to support the operation and get fun extras like spawn points, advanced access...
+
+> More specific tier info [below](./01-Getting-Started#community-access)
+
+> As more powerful features are added in the future these tiers will change.
+
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
 1. _Pick_ a membership type ([community](./01-Getting-Started#community-access)/[patreon](./01-getting-started#subscription)) to _join_ the [PK Radar Discord server (invite)](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
