@@ -9,7 +9,7 @@ Access to PK Radar and its services require authentication through [Discord](htt
 #### Membership Tiers in a nutshell
 Currently 3 tiers are available:
 
-1. Community - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
+1. Community Edition - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
 1. Premium - adds Custom DM alerts and more location details.
 1. Philanthropist - for those who want to support the operation and get fun extras like spawn points, advanced access...
 
@@ -44,7 +44,7 @@ graph LR
     D --> C
 ```
 ### [Community Access](./01-getting-started#community-access-signup)
-Community Access (CA) is free for members and meant to help build community with the basics.
+Community Edition (CE) is free for members and meant to help build community with the basics.
 <details><summary>Features</summary>
 <p>
 
@@ -81,7 +81,7 @@ See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for 
 
 ### [Subscription](./01-getting-started#subscription-signup)
 
-<details><summary>CA + Exclusive Features</summary>
+<details><summary>CE + Exclusive Features</summary>
 <p>
 
 > General features are outlined here<br>
