@@ -64,6 +64,23 @@ Ensure Notifications are enabled on your device for the Discord app.
 
 ## FAQ
 
+#### I'm not getting DM notifications from the pk alerts bot, but I get other Discord notifications.
+
+<details><summary>Allow messages from PK Radar server members like the alerts bot</summary>
+<p>
+
+Like any other social platform Discord has spam and unsolicited messages.<br>
+To avoid this some will "block direct messages from server members" in `Privacy & Saftey` and forget it's been set.
+
+Try this guide to allow messages from the PK Radar server so the PK Alerts bot can reach your account.<br>
+
+[<img src="https://user-images.githubusercontent.com/41926716/214469881-a73760c5-c6ba-44b6-ac61-82ac34965d1e.jpg" alt="server member dm guide" width="500"/>](https://www.swipetips.com/how-to-block-messages-from-non-friends-on-discord)<br>
+
+[Swipetips: How to block messages from non friend on Discord](https://www.swipetips.com/how-to-block-messages-from-non-friends-on-discord)<br>
+
+</p>
+</details>
+
 ### Discord help and links
 [Discord Notifications 101](https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101)<br>
 
