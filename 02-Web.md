@@ -295,6 +295,9 @@ Any mon (like Zorua) can be excluded from the map in its menu.<br>
 </p>
 </details>
 
+>Can't see 3 dot menus?<br>
+See current [solution](https://github.com/mattlesnake/pk/issues/67#issuecomment-1404167802).
+
 ## Spawn Points
 <img src="https://user-images.githubusercontent.com/41926716/193969505-5bcbc9a3-21e0-4720-9682-b9347d4ad3e3.JPEG" alt="spawn points" width="100"/>
 
