@@ -120,7 +120,7 @@ To find frequently occurring items see [Stops](#Stops)
 
 ## Custom Alerts
 
-<img src="https://user-images.githubusercontent.com/41926716/199820679-071087a4-ac2a-424b-a5fd-b33a3f385f16.PNG" alt="rare results" width="100"/>
+[<img src="https://user-images.githubusercontent.com/41926716/199820679-071087a4-ac2a-424b-a5fd-b33a3f385f16.PNG" alt="rare results" width="100"/>](../03-Alerts)
 
 <details><summary>Configuring</summary>
 <p>
