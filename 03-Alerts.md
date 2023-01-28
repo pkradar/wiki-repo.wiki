@@ -58,15 +58,48 @@ Ensure Notifications are enabled on your device for the Discord app.
 ### Custom
 Also known as "DM alerts", these are user configured and sent to their individual account.
 
-[<img src="https://user-images.githubusercontent.com/41926716/215293075-51d65f07-54ba-4f50-93f0-dd529a58886a.PNG" width="250"/>](#Setup)
+[<img src="https://user-images.githubusercontent.com/41926716/215293075-51d65f07-54ba-4f50-93f0-dd529a58886a.PNG" width="125"/>](#Setup)
 
-[<img src="https://user-images.githubusercontent.com/41926716/215292790-2232011b-0132-43da-a8c8-ea9e2f8b9306.png" alt="hundo" width="250"/>](#Setup)
+[<img src="https://user-images.githubusercontent.com/41926716/215292790-2232011b-0132-43da-a8c8-ea9e2f8b9306.png" alt="hundo" width="125"/>](#Setup)
 
+## Custom Alerts Access
+One of the most useful parts of a scanning system, this is a subscription feature to support operations, research & development.
 
+See [Getting Started Guide](./01-Getting-Started#subscription-signup) or go straight to [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)<br>
 
-## Setup
+[<img src="https://user-images.githubusercontent.com/41926716/215293492-d4dc01cd-7a9c-401b-81d2-e41b5ca2f499.png" width="250"/>](https://www.patreon.com/bePatron?u=40614053)
 
 ## Configuration
+There are multiple ways to configure your custom alerts.<br>
+Each method is just a different interface for the same alerts.
+* [Built-in Web map](#Built-in-map)
+* [Legacy Web](#Legacy-Alerts-Site)
+* [Command Line Interface(CLI) or DMs](#command-line-interface-cli)
+
+### Built-in map
+The built-in web map interface is the main way to configure alerts.<br>
+Review the [tutorial](./02-Web#built-in-tutorial) for instructions.
+> We'll add docs, examples, and guides here as they're written.<br>
+
+[<img src="https://user-images.githubusercontent.com/41926716/215294811-cb91006b-7e82-42e0-80d4-3d03e638d014.PNG" width="125"/>](./02-Web#built-in-tutorial)
+
+[<img src="https://user-images.githubusercontent.com/41926716/215294150-f7ae6aa1-0b04-44d3-82c3-b9b30ee0afe1.PNG" width="125"/>](./02-Web#built-in-tutorial)
+
+> Try the Legacy alerts site while learning the built-in config.
+
+### Legacy Alerts site
+For some [alerts.pkradar.com](https://alerts.pkradar.com) is more intuitive.
+This can be helpful while learning the built-in interface.
+
+[<img src="https://user-images.githubusercontent.com/41926716/215295145-d1c56b3c-e991-4d42-beda-8488aa728c00.PNG" width="250"/>](https://alerts.pkradar.com)
+
+> This legacy interface will be phased out by its writers in the medium term.
+
+### Command Line Interface (CLI)
+The `CLI` is perhaps the best way for highly specific triggers and rapid bring-up.<br>
+See the [poracle manual](https://muckelba.github.io/poracleWiki/userguide/en/options.html) for further info.
+
+[<img src="https://user-images.githubusercontent.com/41926716/215295501-4bd9364b-f9ee-4f7a-8270-0ac3245524b0.PNG" width="250"/>](https://muckelba.github.io/poracleWiki/userguide/en/options.html)
 
 ## FAQ
 
