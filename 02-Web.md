@@ -128,10 +128,11 @@ To find frequently occurring items see [Stops](#Stops)
 </details>
 
 ## Custom Alerts
+One of the main reasons people come here, alerts get their own [Alerts page](./03-Alerts).
 
 [<img src="https://user-images.githubusercontent.com/41926716/199820679-071087a4-ac2a-424b-a5fd-b33a3f385f16.PNG" alt="rare results" width="100"/>](./03-Alerts)
 
-<details><summary>Configuring</summary>
+<details><summary>Tutorial help</summary>
 <p>
 
 [<img src="https://user-images.githubusercontent.com/41926716/199820326-9070b64d-0f52-484c-8300-2bc2a0d1af8b.png" alt="hundo" width="600"/>](./03-Alerts)<br>
