@@ -27,7 +27,7 @@ The amount of info shown depends on the notification type. The first two types u
 
 ### Channel
 Channel alerts are preconfigured by admins for popular choices to get players up and running quickly. Common channels are for 100% IVs, big magikarp, unowns, etc.<br>
-To use simply turn on notifications for that channel.<br>
+Simply turn on notifications for that channel.<br>
 
 <img src="https://user-images.githubusercontent.com/41926716/202067323-d48ad43d-aa90-4eba-8751-30836677e0a5.PNG" alt="big-fish-notification" width="250"/><br>
 
@@ -55,7 +55,13 @@ Ensure Notifications are enabled on your device for the Discord app.
 </p>
 </details>
 
-### Direct Message
+### Custom
+Also known as "DM alerts", these are user configured and sent to their individual account.
+
+[<img src="https://user-images.githubusercontent.com/41926716/215293075-51d65f07-54ba-4f50-93f0-dd529a58886a.PNG" width="250"/>](#Setup)
+
+[<img src="https://user-images.githubusercontent.com/41926716/215292790-2232011b-0132-43da-a8c8-ea9e2f8b9306.png" alt="hundo" width="250"/>](#Setup)
+
 
 
 ## Setup
