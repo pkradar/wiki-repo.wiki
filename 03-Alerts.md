@@ -58,9 +58,11 @@ Ensure Notifications are enabled on your device for the Discord app.
 ### Custom
 Also known as "DM alerts", these are user configured and sent to their individual account.
 
-[<img src="https://user-images.githubusercontent.com/41926716/215293075-51d65f07-54ba-4f50-93f0-dd529a58886a.PNG" width="125"/>](#Setup)
+[<img src="https://user-images.githubusercontent.com/41926716/215292790-2232011b-0132-43da-a8c8-ea9e2f8b9306.png" alt="hundo" width="125"/>](#custom-alerts-access)
 
-[<img src="https://user-images.githubusercontent.com/41926716/215292790-2232011b-0132-43da-a8c8-ea9e2f8b9306.png" alt="hundo" width="125"/>](#Setup)
+[<img src="https://user-images.githubusercontent.com/41926716/215293075-51d65f07-54ba-4f50-93f0-dd529a58886a.PNG" width="125"/>](#configuration)
+
+
 
 ## Custom Alerts Access
 One of the most useful parts of a scanning system, this is a subscription feature to support operations, research & development.
