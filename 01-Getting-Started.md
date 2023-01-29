@@ -193,33 +193,28 @@ Posting in `#register-here` not required but it's still fun!
 
 ### Linking Patreon and Discord Accounts
 
-> **IMPORTANT:** This is required to get access to subscriber benefits like custom alerts.
+> **IMPORTANT:** Linking is required to get access to subscriber benefits like custom alerts.
 
-Still at the welcome message?<br>
-**I.** _Scroll down_<br>
-**II.** _Click_ `Connect to Discord`<br>
-***III.*** _Skip_ to step 4<br>
-
-[<img src="https://user-images.githubusercontent.com/41926716/215300696-0dd64c78-6073-48df-b355-76c3c2397930.jpg" width="125"/>](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
+[<img src="https://user-images.githubusercontent.com/41926716/215302938-92aaff82-50d7-4bdd-8eea-c5193c47d616.PNG" width="250"/>](https://www.patreon.com/settings/apps)
 
 <details><summary>Step-by-step instructions</summary>
 <p>
 
-1. Log into Patreon<br>
-<img src="https://user-images.githubusercontent.com/41926716/182243152-84a8a34a-25bb-47d1-9868-c7ab45e4d0fc.png" alt="Log In" width="500"/><br><br>
-1. Click on Settings in the menu<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/182243338-7b8337ae-bbea-4f29-91e3-199094ba4702.png" alt="Settings" width="500"/><br><br>
-1. Click on More > [Connected Apps](https://www.patreon.com/settings/apps) from the menu bar<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/182243456-5e8f654c-b9d7-46e1-a7da-fd92898419f6.png" alt="more button" width="500"/><br><br>
-1. Click the Connect button next to Discord under App Integrations<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/182243503-712beaf1-7ad6-4a1c-84a4-3b48916cb3fe.png" alt="connect button" width="500"/><br><br>
-1. Enter the email address or phone number you use to log in with Discord and your password and click the Login button<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/182244773-e3dcda0c-ff1d-43ab-ab3c-da8ab6f6d9cf.png" alt="credentials" width="500"/><br><br>
-1. Click the Authorize button<br><br>
-<img src="https://user-images.githubusercontent.com/41926716/182244404-9c88a913-ddb7-414c-a5b9-e32be3d8736e.png" alt="spawn points" width="500"/><br><br>
-1. You've successfully linked Discord to Patreon! You may need to refresh the page
+1. Use **[this link](https://www.patreon.com/settings/apps)** to go to the `Connected Apps` tab on the Patreon website.<br>
+1. _Click_ `Connect` for the Discord app.<br>
+(_Scroll right_ or use **Landscape mode** if necessary)<br>
+[<img src="https://user-images.githubusercontent.com/41926716/215302855-d36e571b-25dc-44f6-9626-d41614d32e98.PNG" width="200"/>](https://www.patreon.com/settings/apps)<br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/215303113-294cffe3-c583-4901-9c78-cde5f402ad45.PNG" width="400"/>](https://www.patreon.com/settings/apps)<br><br>
+1. _Authorize_ the Patreon application to Access your Discord Account<br>
+<img src="https://user-images.githubusercontent.com/41926716/215303223-d3b7610d-2bdb-4ae6-bcc0-1cc3541dd0a2.PNG" width="200"/><br><br>
+1. _Verify_ the Discord account is **linked** when the button says "Disconnect"<br>
+(You may need to refresh the page to see "Disconnect")<br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/215302938-92aaff82-50d7-4bdd-8eea-c5193c47d616.PNG" width="250"/>](https://www.patreon.com/settings/apps)<br>
+1. You've successfully linked Discord to Patreon!<br>
+Now you can log into [www.pkradar.com](https://www.pkradar.com)<br><br>
+[<img src="https://user-images.githubusercontent.com/41926716/215303792-f6abacaf-da6b-4438-bae0-c6acf2bf9d88.png" width="250"/>](https://www.pkradar.com)
 
 </p>
 </details>
 
-> Directly from the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role) with pictures added.
+> For more see the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
