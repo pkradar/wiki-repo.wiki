@@ -193,7 +193,16 @@ Posting in `#register-here` not required but it's still fun!
 
 ### Linking Patreon and Discord Accounts
 
-<details><summary>More</summary>
+> **Important:** This is required to get access to subscriber benefits like custom alerts.
+
+Still at the welcome message?<br>
+1. _Scroll down_
+1. _Click_ `Connect to Discord`
+1. _Skip_ to step 4.
+
+[<img src="https://user-images.githubusercontent.com/41926716/215300696-0dd64c78-6073-48df-b355-76c3c2397930.jpg" width="125"/>](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
+
+<details><summary>Step-by-step instructions</summary>
 <p>
 
 Based on the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
