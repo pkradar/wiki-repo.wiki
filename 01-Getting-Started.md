@@ -193,9 +193,9 @@ Posting in `#register-here` not required but it's still fun!
 
 ### Linking Patreon and Discord Accounts
 
-> **IMPORTANT:** Linking is required to get access to subscriber benefits like custom alerts.
+> **REQUIRED ACTION:** Linking is required to get access to subscriber benefits like custom alerts.
 
-[<img src="https://user-images.githubusercontent.com/41926716/215302938-92aaff82-50d7-4bdd-8eea-c5193c47d616.PNG" width="250"/>](https://www.patreon.com/settings/apps)
+[<img src="https://user-images.githubusercontent.com/41926716/215353975-95cfed72-4665-46ec-ad6a-ad6bec582dfb.PNG" width="250"/>](https://www.patreon.com/settings/apps)
 
 <details><summary>Step-by-step instructions</summary>
 <p>
@@ -209,10 +209,10 @@ Posting in `#register-here` not required but it's still fun!
 <img src="https://user-images.githubusercontent.com/41926716/215303223-d3b7610d-2bdb-4ae6-bcc0-1cc3541dd0a2.PNG" width="200"/><br><br>
 1. _Verify_ the Discord account is **linked** when the button says "Disconnect"<br>
 (You may need to refresh the page to see "Disconnect")<br><br>
-[<img src="https://user-images.githubusercontent.com/41926716/215302938-92aaff82-50d7-4bdd-8eea-c5193c47d616.PNG" width="250"/>](https://www.patreon.com/settings/apps)<br>
+[<img src="https://user-images.githubusercontent.com/41926716/215353975-95cfed72-4665-46ec-ad6a-ad6bec582dfb.PNG" width="300"/>](https://www.patreon.com/settings/apps)<br>
 1. You've successfully linked Discord to Patreon!<br>
 Now you can log into [www.pkradar.com](https://www.pkradar.com)<br><br>
-[<img src="https://user-images.githubusercontent.com/41926716/215303792-f6abacaf-da6b-4438-bae0-c6acf2bf9d88.png" width="250"/>](https://www.pkradar.com)
+[<img src="https://user-images.githubusercontent.com/41926716/215354113-f2ebbfc7-702d-4ecd-8c8a-c3c4caa0d22b.PNG" width="250"/>](https://www.pkradar.com)
 
 </p>
 </details>
