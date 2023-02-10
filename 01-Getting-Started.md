@@ -101,6 +101,7 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
      - Quests
      - Invasions
      - Weather
+1. Nests on web map
 1. Dual Quests
    - Normal - (AR Scanning task in inventory)
    - Alt - (No AR task held)
@@ -115,7 +116,7 @@ See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
 </details>
 
 > Subscribers are rewarded with the newest, exclusive, and resource intensive features.<br>
-Their funding is ***essential*** to PK Radar's health.<br>
+Your funding is ***essential*** to pk radar's health.<br>
 Much thanks for your support!
 
 # Signup
