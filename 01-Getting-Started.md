@@ -10,7 +10,7 @@ Access to PK Radar and its services require authentication through [Discord](htt
 Currently 3 tiers are available:
 
 1. Community Edition - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
-1. Premium - adds Custom DM alerts and more location details.
+1. Premium - adds Custom DM alerts, Nests, all fence details.
 1. Philanthropist - for those who want to support the operation and get fun extras like spawn points, advanced access...
 
 **24 Jan 2023** - Free-trials for Premium tier are now available for beta testing.<br>
