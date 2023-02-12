@@ -16,12 +16,14 @@ This page is intended for:
 
 In Feb 2023 Holly Springs and Fuquay-Varina maps joined pk radar!
 
-This mean the leading maps of NC are now under 1 roof:
+The leading maps in the heart of NC are now under one roof.
 
-**[sprangs.okhuny.com](https://sprangs.okhuny.com) --> [pkradar.com](https://www.pkradar.com)**<br>
-**[kd.okhuny.com](https://kd.okhuny.com)           --> [pkradar.com](https://www.pkradar.com)**<br>
-**[pogomap.dev](https://pogomap.dev)               --> [pkradar.com](https://www.pkradar.com)**<br>
-**[phokingmaps.com](https://phokingmaps.com)       --> [pkradar.com](https://www.pkradar.com)**<br>
+```mermaid
+graph LR
+    A([<a href='pogomap.dev'>pogomap.dev</a>]) --> D(((<a href='pkradar.com'><b>pkradar.com</b></a>)))
+    B(<a href='phokingmaps.com'>phokingmaps.com</a>) -->D
+    C><a href='okhuny.com'>okhuny.com</a>] --> D
+```
 
 <details><summary>Key Features</summary>
 <p>
