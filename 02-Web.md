@@ -6,8 +6,11 @@ Some features only available to elevated accounts.
 
 # Background
 
->This page is written for the new Oct '22 Web GUI.<br>
-Old map sites will be phased out through Nov.<br>
+This page is intended for:
+* New users
+* Anybody learning the cutting-edge interface
+* Users migrating from other map systems
+* General Web GUI help
 
 ## Migrating from other maps
 
