@@ -9,7 +9,16 @@ Some features only available to elevated accounts.
 >This page is written for the new Oct '22 Web GUI.<br>
 Old map sites will be phased out through Nov.<br>
 
-**[phokingmaps.com](https://phokingmaps.com) --> [pkradar.com](https://www.pkradar.com)**<br>
+## Migrating from other maps
+
+In Feb 2023 Holly Springs and Fuquay-Varina maps joined pk radar!
+
+This mean the leading maps of NC are now under 1 roof:
+
+**[sprangs.okhuny.com](https://sprangs.okhuny.com) --> [pkradar.com](https://www.pkradar.com)**<br>
+**[kd.okhuny.com](https://kd.okhuny.com)           --> [pkradar.com](https://www.pkradar.com)**<br>
+**[pogomap.dev](https://pogomap.dev)               --> [pkradar.com](https://www.pkradar.com)**<br>
+**[phokingmaps.com](https://phokingmaps.com)       --> [pkradar.com](https://www.pkradar.com)**<br>
 
 <details><summary>Key Features</summary>
 <p>
