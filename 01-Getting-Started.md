@@ -1,23 +1,16 @@
 # Overview
-Welcome and thanks for checking out PK Radar!<br>
-<br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="500"/>](https://discord.gg/9eJDEedtfz)<br><br>
-
 This page steps users through the on-boarding process.<br>
-Access to PK Radar and its services require authentication through [Discord](https://discord.com/).<br>
-> Discord is a freely available service that hosts communities from gaming/coding/school groups to the workplace.
+Access to PK Radar and its services require authentication through a free [Discord](https://discord.com/) account.<br>
+
+***Welcome*** and ***thanks*** for checking out pk radar!<br>
+<br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="500"/>](https://discord.gg/9eJDEedtfz)<br><br>
 
 #### Membership Tiers in a nutshell
 Currently 3 tiers are available:
 
 1. Community Edition - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
 1. Premium - adds Custom DM alerts, Nests, local fence details.
-1. Philanthropist - for those who want to support the operation and get fun extras like spawn points, advanced access...
-
-**24 Jan 2023** - Free-trials for Premium tier are now available for beta testing.<br>
-See [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
-> More specific tier info [below](./01-Getting-Started#community-access)
-
-> As more powerful features are added in the future these tiers _will_ change.
+1. Philanthropist - support free features & operation. Get fun extras like spawn points, advanced access...
 
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
@@ -31,12 +24,17 @@ graph LR
     B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     C --> E((Have Fun!))
 ```
-> Further help is available by contacting an `@admin` on the PK Discord server.<br>
+
+> Further help is available by contacting an `@admin` on the pk Discord server.<br>
 Reach out through [Linktr.ee/pkradar](https://linktr.ee/pkradar) if there are issues using Discord.
+
+> More specific tier info [below](./01-Getting-Started#community-access)
+
+> As more powerful features are added in the future these tiers _will_ change.
 
 ## Membership
 
-Pick a membership path below to join the PK Discord server.<br>
+Pick a membership path below to join the pk Discord server.<br>
 Either works and can be switched anytime.
 ```mermaid
 graph LR
