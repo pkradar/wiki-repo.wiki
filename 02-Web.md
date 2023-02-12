@@ -7,7 +7,7 @@ Some features only available to elevated accounts.
 # Background
 
 This page is intended for:
-* New users
+* New members
 * Anybody learning the cutting-edge interface
 * Users migrating from other map systems
 * General Web GUI help
