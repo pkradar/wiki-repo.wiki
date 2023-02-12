@@ -194,9 +194,7 @@ Posting in `#register-here` not required but it's still fun!
 
 ### Linking Patreon and Discord Accounts
 
-> **REQUIRED ACTION:** Linking is required to get access to subscriber benefits like custom alerts.
-
-[<img src="https://user-images.githubusercontent.com/41926716/215353975-95cfed72-4665-46ec-ad6a-ad6bec582dfb.PNG" width="250"/>](https://www.patreon.com/settings/apps)
+***ACTION REQUIRED:*** Linking is required to get access to subscriber benefits like custom alerts.
 
 <details><summary>Step-by-step instructions</summary>
 <p>
@@ -217,5 +215,7 @@ Now you can log into [www.pkradar.com](https://www.pkradar.com)<br><br>
 
 </p>
 </details>
+
+[<img src="https://user-images.githubusercontent.com/41926716/215353975-95cfed72-4665-46ec-ad6a-ad6bec582dfb.PNG" width="250"/>](https://www.patreon.com/settings/apps)
 
 > For more see the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
