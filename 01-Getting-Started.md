@@ -180,8 +180,8 @@ _Click_ `Register` if a new account is needed.<br><br>
 1. _Complete_ the Patreon enrollment process.<br>
 1. [_Link_ your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
 1. ***Action required:*** _Complete_ and _submit_ the [membership application](https://dyno.gg/form/5cdf09af) in [#getting-started](https://discord.com/channels/739865703561035778/1003768919489790093/1078517218448506991) **within 48h**.<br>
-An admin will run a quick check before granting membership.<br>
-Patreon subscription immediately grants pk radar access, but to maintain access registration is required.
+*An admin will run a quick check before granting membership.*<br>
+*Patreon subscription immediately grants access, but to maintain it registration is required.*
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
@@ -189,7 +189,7 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 * Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive pk alerts.<br>
 * Alerts can also be [configured here](./02-Web#custom-alerts) without the greeting message.
 
-> Patreon membership automatically grants pk radar access.
+> Patreon membership automatically grants pk radar access for **48h**.
 
 > Remember to [Link your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
 
