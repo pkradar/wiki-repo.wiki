@@ -41,18 +41,19 @@ Pick a membership path below to join the pk Discord server.<br>
 Either works and can be switched anytime.
 ```mermaid
 graph LR
-    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> pk radar <br/> Server</a>)
+    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> pk radar <br/> server</a>)
     B --> |Community Access| C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Add <br/> Subscription <br/> Features</a>)
     D --> C
 ```
 ### [Community Access](./01-getting-started#community-access-signup)
-Community Edition (CE) is free for members and meant to help build community with the basics.
+Community Edition (CE) features are *open* for members and meant to help build community with the basics.
+
 <details><summary>Features</summary>
 <p>
 
 > Features are fluid with new ones being added regularly.<br>
-See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for more current info.
+See the base tier on [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053) for more current info.
 
 1. [Current Areas](https://fences.pkradar.com) for your local Discord Server
    - RDU
@@ -79,8 +80,9 @@ See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for 
 </p>
 </details>
 
-> The majority of features are free for members but ***are not free to run***<br>
-> If you like my work or regularly find it useful please support via [Patreon](https://www.patreon.com/bePatron?u=40614053)
+> *Open* features are "free" courtesy of staff and member contributions. :rainbow:<br>
+> They're free for members but ***are not free to run***<br>
+> If you like my work or regularly find it useful please support via [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
 
 ### [Subscription](./01-getting-started#subscription-signup)
 
@@ -88,7 +90,7 @@ See the free tier on [Patreon](https://www.patreon.com/bePatron?u=40614053) for 
 <p>
 
 > General features are outlined here<br>
-See [Patreon](https://www.patreon.com/bePatron?u=40614053) for details.
+See [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053) for details.
 
 1. All [Current Areas](https://fences.pkradar.com)
 1. Discord direct message alerts
@@ -126,7 +128,7 @@ Much thanks for your support!
 
 ```mermaid
 graph LR
-    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> pk radar <br/> Server</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> pk radar <br/> server</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
     B --> E(<a href='https://www.pkradar.com'>pkradar.com</a>)
@@ -152,7 +154,7 @@ An admin will run a quick check before granting membership.<br><br>
 
 ```mermaid
 graph LR
-    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> pk radar <br/> Invite</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> pk radar <br/> invite</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
     B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Subscribe <br/> via <br/> Patreon</a>)
@@ -177,6 +179,8 @@ _Click_ `Register` if a new account is needed.<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093578-362171bc-2443-4ac2-b0b3-db6d6847ace9.png" alt="patreon-tier" width="250"/>](https://www.patreon.com/bePatron?u=40614053)<br><br>
 1. _Complete_ the Patreon enrollment process.<br>
 1. [_Link_ your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
+1. ***Action required:*** Patreon subscription immediately grants pk radar access.<br>
+To maintain access please complete the registration process in [#getting-started](https://discord.gg/9eJDEedtfz) **within 48h**.
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
@@ -184,10 +188,11 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 * Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive pk alerts.<br>
 * Alerts can also be [configured here](./02-Web#custom-alerts) without the greeting message.
 
-> Patreon membership automatically grants pk discord membership.<br>
-Posting in `#register-here` not required but it's still fun!
+> Patreon membership automatically grants pk radar access.
 
-#### Further steps
+> Remember to [Link your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
+
+### Further steps
 1. Take the built-in [tutorial](./02-Web#built-in-tutorial)
 1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface)
 
