@@ -140,14 +140,14 @@ graph LR
 [<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
-1. _Introduce_ yourself in `#register-here`.<br>
-_Post_ your Game Profile and _say_ Hello.<br>
+1. _Complete_ and _submit_ the [membership application](https://dyno.gg/form/5cdf09af) in [#register-here](https://discord.gg/9eJDEedtfz).<br>
+1. _Post_ your trainer profile pic in [#trainer-profiles](https://discord.com/channels/739865703561035778/1078521400630984714)<br>
 An admin will run a quick check before granting membership.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200082736-d16ee5d7-8ee7-40b1-ba45-efadb72e5e00.jpeg" alt="pogo-profile" width="250"/><br>
 1. You're in! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
-#### Further steps
-1. Take the built-in [tutorial](./02-Web#built-in-tutorial)
+### Further steps
+1. Take the built-in [tutorial](./02-Web#built-in-tutorial) ***strongly encouraged***
 1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface)
 
 ## Subscription Signup
@@ -179,8 +179,10 @@ _Click_ `Register` if a new account is needed.<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093578-362171bc-2443-4ac2-b0b3-db6d6847ace9.png" alt="patreon-tier" width="250"/>](https://www.patreon.com/bePatron?u=40614053)<br><br>
 1. _Complete_ the Patreon enrollment process.<br>
 1. [_Link_ your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
-1. ***Action required:*** Patreon subscription immediately grants pk radar access.<br>
-To maintain access please complete the registration process in [#getting-started](https://discord.gg/9eJDEedtfz) **within 48h**.
+1. ***Action required:*** _Complete_ and _submit_ the [membership application](https://dyno.gg/form/5cdf09af) in [#getting-started](https://discord.gg/9eJDEedtfz) **within 48h**.<br>
+Patreon subscription immediately grants pk radar access, but to maintain access registration is required.
+1. _Post_ your trainer profile pic in [#trainer-profiles](https://discord.com/channels/739865703561035778/1078521400630984714)<br>
+An admin will run a quick check before granting membership.<br><br>
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
@@ -193,7 +195,7 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 > Remember to [Link your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
 
 ### Further steps
-1. Take the built-in [tutorial](./02-Web#built-in-tutorial)
+1. Take the built-in [tutorial](./02-Web#built-in-tutorial) ***strongly encouraged***
 1. Continue on to [configure](./02-Web#config) or get started with the [web primer](./02-Web#learning-the-new-interface)
 
 ## Help
