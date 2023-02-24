@@ -1,6 +1,6 @@
 # Overview
 This page steps users through the on-boarding process.<br>
-Access to PK Radar and its services require authentication through a free [Discord](https://discord.com/) account.<br>
+Access to pk radar and its services require authentication through a free [Discord](https://discord.com/) account.<br>
 
 ***Welcome*** and ***thanks*** for checking out pk radar!<br>
 <br>[<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="500"/>](https://discord.gg/9eJDEedtfz)<br><br>
@@ -8,29 +8,32 @@ Access to PK Radar and its services require authentication through a free [Disco
 #### Membership Tiers in a nutshell
 Currently 3 tiers are available:
 
-1. Community Edition - free and includes POIs, Raids, Both quests, IVs, and Discord channel alerts.
-1. Premium - adds Custom DM alerts, Nests, local fence details.
-1. Philanthropist - support free features & operation. Get fun extras like spawn points, advanced access...
+1. **Community Edition** - *open* and includes POIs, raids, 2x quests/stop, IVs, and discord channel alerts.
+1. **Premium** - adds Custom DM alerts, nests, and local fences. Free 7-day trial available.
+1. **Philanthropist** - adds spawn points, devices (*status | locations | routes*), weather, advanced access, and more. Help support the operation. 🙏🏽
+
+> Open features are "free" courtesy of staff and member contributions.<br>
+Please consider funding if you like our work.<br>
+[*patreon.com/pkradar*](https://www.patreon.com/bePatron?u=40614053)
 
 ### Basic Steps
 1. _Login_ or _create_ a [Discord](https://discord.com/register) account
-1. _Pick_ a membership type ([community](./01-Getting-Started#community-access)/[patreon](./01-getting-started#subscription)) to _join_ the [PK Radar Discord server (invite)](https://discord.gg/9eJDEedtfz)<br>(This server invite link will create a Discord account if needed)
+1. _Pick_ a membership type ([community](./01-Getting-Started#community-access)/[patreon](./01-getting-started#subscription)) to _join_ the [pk radar discord (**server invite**)](https://discord.gg/9eJDEedtfz)<br>
+ *(This server invite link will create a Discord account if needed)*
 1. _Login_ to [www.pkradar.com](https://www.pkradar.com) with your Discord account
 1. Have fun and enjoy!
 
 ```mermaid
 graph LR
-    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> pk radar <br/> Server</a>)
     B --> C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     C --> E((Have Fun!))
 ```
 
 > Further help is available by contacting an `@admin` on the pk Discord server.<br>
-Reach out through [Linktr.ee/pkradar](https://linktr.ee/pkradar) if there are issues using Discord.
+Reach out through [linktr.ee/pkradar](https://linktr.ee/pkradar) if there are issues using Discord.
 
-> More specific tier info [below](./01-Getting-Started#community-access)
-
-> As more powerful features are added in the future these tiers _will_ change.
+> As funding changes & more powerful features are added these tiers _will_ change.
 
 ## Membership
 
@@ -38,7 +41,7 @@ Pick a membership path below to join the pk Discord server.<br>
 Either works and can be switched anytime.
 ```mermaid
 graph LR
-    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://discord.gg/9eJDEedtfz'>Discord <br/> Account</a>)) -.-> B(<a href='https://discord.gg/9eJDEedtfz'>Join <br/> pk radar <br/> Server</a>)
     B --> |Community Access| C(<a href='https://www.pkradar.com'>pkradar.com</a>)
     B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Add <br/> Subscription <br/> Features</a>)
     D --> C
@@ -123,7 +126,7 @@ Much thanks for your support!
 
 ```mermaid
 graph LR
-    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> PK Radar <br/> Server</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Register with <br/> pk radar <br/> Server</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
     B --> E(<a href='https://www.pkradar.com'>pkradar.com</a>)
@@ -131,7 +134,7 @@ graph LR
 ```
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules. 
-1. _Click_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
+1. _Click_ the [pk radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
@@ -149,7 +152,7 @@ An admin will run a quick check before granting membership.<br><br>
 
 ```mermaid
 graph LR
-    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> PK Radar <br/> Invite</a>)
+    A((<a href='https://github.com/pkradar/wiki-repo/wiki/Terms-and-Conditions'>Rules)) --> |Existing <br/> Discord <br/> Account| B(<a href='https://discord.gg/9eJDEedtfz'>Accept <br/> pk radar <br/> Invite</a>)
     A --> C(<a href='https://discord.gg/9eJDEedtfz'>Create <br/> Discord <br/> Account</a>)
     C --> B
     B --> D(<a href='https://www.patreon.com/bePatron?u=40614053'>Subscribe <br/> via <br/> Patreon</a>)
@@ -160,12 +163,12 @@ graph LR
 ```
 
 1. _Read_ the [Terms and Conditions](./Terms-and-Conditions) and [Community](./Terms-and-Conditions#community) rules.
-1. _Use_ the [PK Radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
+1. _Use_ the [pk radar invite](https://discord.gg/9eJDEedtfz) and _login_ with your Discord account.<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
 1. _Select_ the Patreon for your area to support local scanning:<br>
-[PK Radar (main)](https://www.patreon.com/bePatron?u=40614053)<br>
+[pk radar (main)](https://www.patreon.com/bePatron?u=40614053)<br>
 [Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
 [Cabarrus](https://www.patreon.com/bePatron?u=46744652)<br>
 [Greensboro](https://www.patreon.com/bePatron?u=57804409)<br>
@@ -177,11 +180,11 @@ _Click_ `Register` if a new account is needed.<br><br>
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
-After linking Patreon & Discord the PK Alerts bot will send a greeting message.<br>
-* Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive PK Alerts.<br>
+After linking Patreon & Discord the pk alerts bot will send a greeting message.<br>
+* Make sure to [allow Direct Messages on the server](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) to receive pk alerts.<br>
 * Alerts can also be [configured here](./02-Web#custom-alerts) without the greeting message.
 
-> Patreon membership automatically grants PK Discord membership.<br>
+> Patreon membership automatically grants pk discord membership.<br>
 Posting in `#register-here` not required but it's still fun!
 
 #### Further steps
