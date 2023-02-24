@@ -180,9 +180,8 @@ _Click_ `Register` if a new account is needed.<br><br>
 1. _Complete_ the Patreon enrollment process.<br>
 1. [_Link_ your Patreon and Discord accounts](./01-getting-started#linking-patreon-and-discord-accounts) to enable exclusive benefits.
 1. ***Action required:*** _Complete_ and _submit_ the [membership application](https://dyno.gg/form/5cdf09af) in [#getting-started](https://discord.gg/9eJDEedtfz) **within 48h**.<br>
-Patreon subscription immediately grants pk radar access, but to maintain access registration is required.
-1. _Post_ your trainer profile pic in [#trainer-profiles](https://discord.com/channels/739865703561035778/1078521400630984714)<br>
 An admin will run a quick check before granting membership.<br>
+Patreon subscription immediately grants pk radar access, but to maintain access registration is required.
 1. You're set up! _Go to_ **[pkradar.com](https://www.pkradar.com)** and enjoy!<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
 
