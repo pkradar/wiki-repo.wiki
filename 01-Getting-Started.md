@@ -13,7 +13,7 @@ Currently 3 tiers are available:
 1. **Philanthropist** - adds spawn points, devices (*status | locations | routes*), weather, advanced access, and more. Help support the operation. 🙏🏽
 
 > Open features are "free" courtesy of staff and member contributions.<br>
-Please consider funding if you like our work.<br>
+Please consider funding this work if you find it useful.<br>
 [*patreon.com/pkradar*](https://www.patreon.com/bePatron?u=40614053)
 
 ### Basic Steps
@@ -30,14 +30,14 @@ graph LR
     C --> E((Have Fun!))
 ```
 
-> Further help is available by contacting an `@admin` on the pk Discord server.<br>
+> Further help is available by contacting an `@admin` on the pk discord server.<br>
 Reach out through [linktr.ee/pkradar](https://linktr.ee/pkradar) if there are issues using Discord.
 
 > As funding changes & more powerful features are added these tiers _will_ change.
 
 ## Membership
 
-Pick a membership path below to join the pk Discord server.<br>
+Pick a membership path below to join the pk discord server.<br>
 Either works and can be switched anytime.
 ```mermaid
 graph LR
@@ -55,13 +55,13 @@ Community Edition (CE) features are *open* for members and meant to help build c
 > Features are fluid with new ones being added regularly.<br>
 See the base tier on [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053) for more current info.
 
-1. [Current Areas](https://fences.pkradar.com) for your local Discord Server
+1. [Current Areas](https://fences.pkradar.com) for your local Discord server
    - RDU
    - Charlotte
    - Triad (GSO/Asheboro)
 2. Points of interest (POI)
    - Stops & Gyms
-   - Quests
+   - 2x Quests/stop
    - Raids
    - Lures
    - Rocket Invasions
@@ -82,7 +82,7 @@ See the base tier on [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40
 
 > *Open* features are "free" courtesy of staff and member contributions. :rainbow:<br>
 > They're free for members but ***are not free to run***<br>
-> If you like my work or regularly find it useful please support via [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
+> If you like this work or regularly find it useful please support via [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053)
 
 ### [Subscription](./01-getting-started#subscription-signup)
 
@@ -101,7 +101,7 @@ See [patreon.com/pkradar](https://www.patreon.com/bePatron?u=40614053) for detai
      - IVs
      - Raids
      - Eggs
-     - Quests
+     - 2x Quests/stop
      - Invasions
      - Weather
 1. Nests on web map
