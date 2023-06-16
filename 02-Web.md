@@ -559,3 +559,11 @@ See [#filter-specific-mons](#filter-specific-mons)
 </p>
 </details>
 
+<details><summary>Is the any list that shows scan areas with locations underneath it? Like for CAM, all of the areas associated with it. Just want to make sure my scan areas are up to date, as we have grown a lot.</summary>
+<p>
+
+Yes, see the [solution](https://discord.com/channels/739865703561035778/844200436461600779/1119274818727067769) in [#help🆘](https://discord.com/channels/739865703561035778/844200436461600779)
+***
+
+</p>
+</details>
