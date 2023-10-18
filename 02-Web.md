@@ -68,6 +68,53 @@ The brains of the leading maps in the heart of NC are now under one roof!
 #### Hundo filter settings
 <img src="https://user-images.githubusercontent.com/41926716/214472403-13304798-9e06-4193-baed-dc2a3c812dca.JPG" alt="hundos filter" width="250"/>
 
+<details><summary>Walkthrough</summary>
+<p>
+
+---
+
+### Instructions for Filtering Hundo Pokémon only
+
+1. **Navigate to the Website**:
+   - Go to `pkradar.com`.
+
+2. **Main Menu Selection**:
+   - Click on the ≡ hamburger menu.
+   - Choose `Pokémon` from the dropdown.
+
+3. **Enable the Filter**:
+   - Ensure the `Enabled` toggle switch is turned ON.
+
+4. **Set IV Range**:
+   - Set `Min %` to `100`.
+   - Set `Max %` to `100`.
+   > This filters the search to display Pokémon with a 100% Individual Value (IV).
+
+5. **Configure Great League Rank**:
+   - Set `Min Rank` to `1`.
+   - Set `Max Rank` to `100`.
+   > This disables PvP filtering.
+
+6. **Configure Ultra League Rank**:
+   - Set `Min Rank` to `1`.
+   - Set `Max Rank` to `100`.
+   > This disables PvP filtering.
+
+7. **100% IV Slider**:
+   - Slide the indicator to `100% IV`.
+
+8. **Gender Selection**:
+   - Ensure the `Gender` is set to `ANY`.
+
+> **Advanced Settings**:
+   - If needed, click the `ADVANCED` button for additional settings and filters. However, if you're looking for hundos, leave these settings at their defaults. Adjusting them may bypass the slider menu.
+
+---
+
+</p>
+</details>
+
+
 ## Built-in Tutorial
 <img src="https://user-images.githubusercontent.com/41926716/204156614-4f6b34f9-81cf-4943-a0b0-b26e556ce1ea.JPEG" alt="tutorial" width="200"/>
 
