@@ -3,8 +3,7 @@
 > Screens shown may differ from the live site.<br>
 Some features only available to elevated accounts.
 
-
-# Background
+## Background
 
 This page is intended for:
 * New members
@@ -12,49 +11,7 @@ This page is intended for:
 * Users migrating from other map systems
 * General Web GUI help
 
-## Migrating from other maps
-
-```mermaid
-graph LR
-    A([<a href='https://pogomap.dev'>pogomap.dev</a>]) --> D(((<a href='https://pkradar.com'><b>pkradar.com</b></a>)))
-    B(<a href='https://phokingmaps.com'>phokingmaps.com</a>) -->D
-    C{{<a href='https://okhuny.com'>okhuny.com</a>}} --> D
-```
-
-In Feb 2023 Holly Springs and Fuquay-Varina maps joined pk radar.
-
-The brains of the leading maps in the heart of NC are now under one roof!
-
-<details><summary>Key Features</summary>
-<p>
-
-[αlpha Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1017907245637455914)<br>
-[βeta Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1024796955328659598)<br>
-
-### Runtime
-* Designed for devices - New language runs Faster, Cooler, & Less batt
-* Less logins/logouts
-
-### Cleaner interface
-* Zones - Stop hopping sites, seamlessly scroll between cities/areas
-* Integrated Alerts config - *Goodbye Alerts site*
-* Native PvP
-* Help and Tutorials
-* Highly configurable
-
-### Content
-* 2x Quests - Both (non)AR quests for Pokestops
-* Spawn points
-* Realtime fences
-* Gym Badge Tracking
-* Weather Cells
-
-</p>
-</details>
-
-# Learning the new interface
-## Main
-### Cheat sheets
+## Cheat sheets
 
 #### Main screen
 <img src="https://user-images.githubusercontent.com/41926716/204155694-d5fa39d7-d1d1-4337-883e-0d163204eb45.JPEG" alt="main-cheat-sheet" width="250"/>
@@ -614,3 +571,52 @@ Yes, see the [solution](https://discord.com/channels/739865703561035778/84420043
 
 </p>
 </details>
+
+## History
+
+<details><summary>Expand</summary>
+<p>
+
+#### Migrating from other maps
+
+```mermaid
+graph LR
+    A([<a href='https://pogomap.dev'>pogomap.dev</a>]) --> D(((<a href='https://pkradar.com'><b>pkradar.com</b></a>)))
+    B(<a href='https://phokingmaps.com'>phokingmaps.com</a>) -->D
+    C{{<a href='https://okhuny.com'>okhuny.com</a>}} --> D
+```
+
+In Feb 2023 Holly Springs and Fuquay-Varina maps joined pk radar.
+
+The brains of the leading maps in the heart of NC are now under one roof!
+
+<details><summary>Key Features</summary>
+<p>
+
+[αlpha Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1017907245637455914)<br>
+[βeta Announcement](https://discord.com/channels/739865703561035778/785932350696980511/1024796955328659598)<br>
+
+### Runtime
+* Designed for devices - New language runs Faster, Cooler, & Less batt
+* Less logins/logouts
+
+### Cleaner interface
+* Zones - Stop hopping sites, seamlessly scroll between cities/areas
+* Integrated Alerts config - *Goodbye Alerts site*
+* Native PvP
+* Help and Tutorials
+* Highly configurable
+
+### Content
+* 2x Quests - Both (non)AR quests for Pokestops
+* Spawn points
+* Realtime fences
+* Gym Badge Tracking
+* Weather Cells
+
+</p>
+</details>
+
+</p>
+</details>
+
