@@ -8,9 +8,9 @@ Access to pk radar and its services require authentication through a free [Disco
 #### Membership Tiers in a nutshell
 Currently 3 tiers are available:
 
-1. **Community Edition** - *open* and includes POIs, raids, 2x quests/stop, IVs, and discord channel alerts.
-1. **Premium** - adds Custom DM alerts, nests, and local fences. Free 7-day trial available.
-1. **Philanthropist** - adds spawn points, devices (*status | locations | routes*), weather, advanced access, and more. Help support the operation. 🙏🏽
+1. **Community Edition** - *open* and includes POIs, raids, IVs, and discord channel alerts.
+1. **Premium** - adds Custom DM alerts, 2x quests/stop, nests, and alerts with high detail fences.
+1. **Philanthropist** - adds spawn points, workers (status | locations), weather, alpha/proto access, showcase rankings, wayfarer, etc... basically everything being worked-on that's not a core premium.
 
 > Open features are "free" courtesy of staff and member contributions.<br>
 Please consider funding this work if you find it useful.<br>
