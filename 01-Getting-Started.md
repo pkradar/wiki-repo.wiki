@@ -201,7 +201,7 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 
 ### Linking Ko-fi and Discord accounts
 
-[help.ko-fi.com - How do I join a Creator's Discord?](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord)
+[How do I join a Creator's Discord? (help.ko-fi.com)](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord)
 
 [<img src="https://github.com/pkradar/wiki-repo/assets/41926716/cf0a460c-b50e-4fcb-acd5-72ffb4509620" width="250"/>](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord)
 
