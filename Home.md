@@ -42,14 +42,14 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 [Schedules, events, and how stuff works](https://github.com/pkradar/wiki-repo/wiki/04-Operations)
 
 ## Links
-**[www.pkradar.com](https://www.pkradar.com)** - Main site<br>
+**[pkradar.com](https://pkradar.com)** - Main site<br>
 [linktr.ee/pkradar](https://linktr.ee/pkradar) - Essential links. Easy Name.<br>
 [fences.pkradar.com](https://fences.pkradar.com/) - Scanning now<br>
 
 [Discord Invite](https://discord.gg/9eJDEedtfz) - For seasoned map users<br>
 [Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - Current work<br>
 
-[Patreon](https://www.patreon.com/bePatron?u=40614053) - Support Engineering & Ops<br>
+[Ko-fi](https://ko-fi.com/W7W1TQIGM) - Support Engineering & Ops<br>
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)<br>
 [Terms and Conditions](./Terms-and-Conditions)
 
