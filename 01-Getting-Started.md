@@ -199,12 +199,18 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 
 ## Help
 
-### Linking Patreon and Discord Accounts
+### Linking Ko-fi and Discord accounts
+
+[help.ko-fi.com - How do I join a Creator's Discord?](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord)
+
+[<img src="https://github.com/pkradar/wiki-repo/assets/41926716/cf0a460c-b50e-4fcb-acd5-72ffb4509620" width="250"/>](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord)
+
+##### Linking Patreon and Discord Accounts
+
+<details><summary>Deprecated</summary>
+<p>
 
 ***ACTION REQUIRED:*** Linking is required to get access to subscriber benefits like custom alerts.
-
-<details><summary>Step-by-step instructions</summary>
-<p>
 
 1. Use **[this link](https://www.patreon.com/settings/apps)** to go to the `Connected Apps` tab on the Patreon website.<br>
 1. _Click_ `Connect` for the Discord app.<br>
@@ -220,9 +226,10 @@ After linking Patreon & Discord the pk alerts bot will send a greeting message.<
 Now you can log into [www.pkradar.com](https://www.pkradar.com)<br><br>
 [<img src="https://user-images.githubusercontent.com/41926716/215354113-f2ebbfc7-702d-4ecd-8c8a-c3c4caa0d22b.PNG" width="250"/>](https://www.pkradar.com)
 
-</p>
-</details>
-
 [<img src="https://user-images.githubusercontent.com/41926716/215353975-95cfed72-4665-46ec-ad6a-ad6bec582dfb.PNG" width="250"/>](https://www.patreon.com/settings/apps)
 
 > For more see the [Patreon Help Page](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
+
+</p>
+</details>
+
