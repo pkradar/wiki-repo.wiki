@@ -169,15 +169,10 @@ graph LR
 [<img src="https://user-images.githubusercontent.com/41926716/200093058-4214522a-da96-460a-80ae-9e584cfddfc8.JPEG" alt="register-new-account" width="250"/>](https://discord.gg/9eJDEedtfz)<br><br>
 _Click_ `Register` if a new account is needed.<br><br>
 <img src="https://user-images.githubusercontent.com/41926716/200093069-2f92deb1-42ea-4830-8f94-9f5f5bb95385.JPEG" alt="register-new-account" width="250"/><br>
-1. _Select_ the Patreon for your area to support local scanning:<br>
-[pk radar (main)](https://ko-fi.com/W7W1TQIGM)<br>
-[Asheboro](https://www.patreon.com/bePatron?u=58854393)<br>
-[Cabarrus](https://www.patreon.com/bePatron?u=46744652)<br>
-[Greensboro](https://www.patreon.com/bePatron?u=57804409)<br>
 
-1. _Select_ a tier<br><br>
-[<img src="https://user-images.githubusercontent.com/41926716/200093578-362171bc-2443-4ac2-b0b3-db6d6847ace9.png" alt="patreon-tier" width="250"/>](https://ko-fi.com/W7W1TQIGM)<br><br>
-1. _Complete_ the Ko-fi enrollment process.<br>
+1. _Select_ a tier and _Complete_ the Ko-fi enrollment process.<br><br>
+[<img src="https://github.com/pkradar/wiki-repo/assets/41926716/5002de43-c669-4ba8-9191-132fe1900680" alt="kofi-tier" width="250"/>](https://ko-fi.com/W7W1TQIGM)<br><br>
+
 1. [_Link_ your Ko-fi and Discord accounts](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-do-I-join-a-Creator-s-Discord) to claim your benefits.
 1. ***Action required:*** _Complete_ and _submit_ the [membership application](https://dyno.gg/form/5cdf09af) in [#getting-started](https://discord.com/channels/739865703561035778/1003768919489790093/1078517218448506991) **within 48h**.<br>
 *An admin will run a quick check before granting membership.*<br>
