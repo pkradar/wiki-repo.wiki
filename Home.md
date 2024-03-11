@@ -25,14 +25,17 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 
 ## Web
 
-[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="200"/>](https://www.pkradar.com)<br>
-<b>[www.pkradar.com](https://www.pkradar.com)</b>
+[pkradar.com](https://www.pkradar.com)<br>
 
-[<img src="https://user-images.githubusercontent.com/41926716/200188898-807c397e-3e67-47e4-8132-92056873e05f.PNG" alt="web-guide" width="200"/>](./02-Web#learning-the-new-interface)<br>
-[Web Guide](./02-Web#learning-the-new-interface) - Crash course for the new interface<br>
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="200"/>](https://www.pkradar.com)
 
-[<img src="https://user-images.githubusercontent.com/41926716/200217480-d49a1c7e-fff7-4af4-a76c-c73790b61b38.png" alt="faq" width="200"/>](./02-Web#FAQ)<br>
-[FAQ](./02-Web#FAQ)
+[Web Guide](./02-Web#learning-the-new-interface)<br>
+
+[<img src="https://user-images.githubusercontent.com/41926716/200188898-807c397e-3e67-47e4-8132-92056873e05f.PNG" alt="web-guide" width="200"/>](./02-Web#learning-the-new-interface)
+
+[FAQ](./02-Web#FAQ)<br>
+
+[<img src="https://user-images.githubusercontent.com/41926716/200217480-d49a1c7e-fff7-4af4-a76c-c73790b61b38.png" alt="faq" width="200"/>](./02-Web#FAQ)
 
 ## Alerts
 [Alerts Guide](./03-Alerts)<br>
@@ -42,15 +45,14 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 [Schedules, events, and how stuff works](https://github.com/pkradar/wiki-repo/wiki/04-Operations)
 
 ## Links
-**[pkradar.com](https://pkradar.com)** - Main site<br>
-[linktr.ee/pkradar](https://linktr.ee/pkradar) - Essential links. Easy Name.<br>
+[pkradar.com](https://pkradar.com) Main site<br>
+[linktr.ee/pkradar](https://linktr.ee/pkradar) Essential links. Easy Name.<br>
+[fences.pkradar.com](https://fences.pkradar.com/) What's scanning now<br>
 
-[Discord Invite](https://discord.gg/9eJDEedtfz) - Slide in<br>
-[Ko-fi](https://ko-fi.com/W7W1TQIGM) [<img src="https://github.com/pkradar/wiki-repo/assets/41926716/df2bbd88-a5ee-4da0-a4dd-28d2b6e3ed33" alt="Ko-fi me please!" width="15"/>](https://ko-fi.com/W7W1TQIGM) - Keep the adventure going<br>
-[fences.pkradar.com](https://fences.pkradar.com/) - What's scanning now<br>
+[Discord Invite](https://discord.gg/9eJDEedtfz) To login<br>
+[Ko-fi](https://ko-fi.com/W7W1TQIGM) [<img src="https://github.com/pkradar/wiki-repo/assets/41926716/df2bbd88-a5ee-4da0-a4dd-28d2b6e3ed33" alt="Ko-fi me please!" width="15"/>](https://ko-fi.com/W7W1TQIGM) Keep the adventure going<br>
 
-
-[Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - Current work & issue tracking<br>
+[Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - Issue tracking & work<br>
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)<br>
 [Terms and Conditions](./Terms-and-Conditions)<br>
 
