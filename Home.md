@@ -44,16 +44,19 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 ## Links
 **[pkradar.com](https://pkradar.com)** - Main site<br>
 [linktr.ee/pkradar](https://linktr.ee/pkradar) - Essential links. Easy Name.<br>
-[fences.pkradar.com](https://fences.pkradar.com/) - Scanning now<br>
 
-[Discord Invite](https://discord.gg/9eJDEedtfz) - For seasoned map users<br>
-[Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - Current work<br>
+[Discord Invite](https://discord.gg/9eJDEedtfz) - Slide in<br>
+[Ko-fi](https://ko-fi.com/W7W1TQIGM) [<img src="https://github.com/pkradar/wiki-repo/assets/41926716/df2bbd88-a5ee-4da0-a4dd-28d2b6e3ed33" alt="Ko-fi me please!" width="15"/>](https://ko-fi.com/W7W1TQIGM) - Keep the adventure going<br>
+[fences.pkradar.com](https://fences.pkradar.com/) - What's scanning now<br>
 
-[Ko-fi](https://ko-fi.com/W7W1TQIGM) - Support Engineering & Ops<br>
+
+[Project Board](https://github.com/users/mattlesnake/projects/3/views/2) - Current work & issue tracking<br>
 [Feedback](https://forms.gle/MXSEiwraLejyk7wn9)<br>
-[Terms and Conditions](./Terms-and-Conditions)
+[Terms and Conditions](./Terms-and-Conditions)<br>
 
-<details><summary>Phasing out and Deprecated</summary>
+[<img src="https://github.com/pkradar/wiki-repo/assets/41926716/6d071d30-3120-4650-a39d-4cc0086ded26" alt="pk discord invite qr" width="200"/>](https://discord.gg/9eJDEedtfz)<br>
+
+<details><summary>Deprecated</summary>
 <p>
 
 #### Phasing out
