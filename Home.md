@@ -25,9 +25,9 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 
 ## Web
 
-[pkradar.com](https://www.pkradar.com)<br>
+[pkradar.com](https://pkradar.com)<br>
 
-[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="200"/>](https://www.pkradar.com)
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="200"/>](https://pkradar.com)
 
 [Web Guide](./02-Web#learning-the-new-interface)<br>
 
@@ -63,7 +63,7 @@ Checkout the [Getting Started Guide](./01-Getting-Started).<br>
 
 #### Phasing out
 Through October 2022 we're shifting to a unified site for all areas.<br>
-**<https://www.phokingmaps.com> => <https://www.pkradar.com>**
+**<https://www.phokingmaps.com> => <https://pkradar.com>**
 
 [Alerts Config](https://alerts.phokingmaps.com/)<br>
 [Asheboro](https://asheboro.phokingmaps.com/)<br>
