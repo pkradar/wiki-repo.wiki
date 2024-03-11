@@ -18,6 +18,5 @@
 ### [[Operations|04-Operations]]
 
 ### [Terms and Conditions](Terms-and-Conditions)
-
-[<img src="https://github.githubassets.com/images/modules/site/icons/funding_platforms/patreon.svg" alt="Sponsor me on Patreon!" width="15"/>](https://www.patreon.com/bePatron?u=40614053)
-[Sponsor PK Radar](https://www.patreon.com/bePatron?u=40614053)
+[<img src="https://github.com/pkradar/wiki-repo/assets/41926716/df2bbd88-a5ee-4da0-a4dd-28d2b6e3ed33" alt="Ko-fi me please!" width="15"/>](https://ko-fi.com/W7W1TQIGM)
+[Sponsor PK Radar](https://ko-fi.com/W7W1TQIGM)
