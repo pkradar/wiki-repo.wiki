@@ -1,5 +1,6 @@
 # Alerts
-
+> This page needs a refresh for clarity and updates. 
+The individual parts are generally still good though.
 ## Overview
 Alerts are some of the most powerful tools in PK Radar because map data is updated so frequently.<br>
 The Discord app will raise a notification immediately after the trigger condition is met.<br>
