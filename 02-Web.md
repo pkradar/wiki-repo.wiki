@@ -572,6 +572,22 @@ Yes, see the [solution](https://discord.com/channels/739865703561035778/84420043
 </p>
 </details>
 
+</p>
+</details>
+
+#### Quests and AR tasks
+If a quest is labeled "AR task" does that mean I need to already have the AR task or not?
+
+> Stops are assigned 2 quests in the game. Which quest players get depends if they have an AR task in their bag.<br>
+
+(Green) `AR Task` means one must have an AR Task while spinning the stop for the **Unova Stone**.<br>
+(Yellow) `No AR` means one ***must not have an AR Task*** while spinning the stop for the **500 Stardust**.<br>
+
+<img src="https://user-images.githubusercontent.com/41926716/194392371-0dfa6a23-94a1-43b4-8ac1-ac67c05bb252.jpeg" alt="ar/non-ar quests" width="250"/><br>
+
+> Try dropping or getting an AR task to get the other quest<br>
+Only one quest/stop per day. Can't spin again and get both. 
+***
 ## History
 
 <details><summary>Expand</summary>
