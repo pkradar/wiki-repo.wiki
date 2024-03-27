@@ -99,7 +99,7 @@ This page is intended for:
 The best stuff is packed in there<br>
 
 ## Login
-[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://www.pkradar.com)
+[<img src="https://user-images.githubusercontent.com/41926716/199818640-c39d280d-e7fa-473d-9b16-3d2c3bb6c143.JPEG" alt="login" width="250"/>](https://pkradar.com)
 
 <details><summary>To log in</summary>
 <p>
@@ -114,7 +114,11 @@ The best stuff is packed in there<br>
 </details>
 
 > Language selection affects menus only.<br>
-Text content initially available in American English.
+
+## Feature Access
+See what features are enabled on your account
+
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/07649262-224c-4f3f-870a-d9b9161ef958" alt="Feature Access Panel" width="250"/>
 
 # Menu
 ## Main Menu `≡` "Hamburger"
@@ -123,15 +127,25 @@ Text content initially available in American English.
 ## Profiles
 <img src="https://github.com/pkradar/wiki-repo/assets/41926716/dfa47e41-8fd1-408b-a09d-5311e89161b1" width="100"/><br>
 
-Save your customized web settings and effortlessly transfer them across platforms with our new web profile/backup feature.
+Save your customized web settings on our servers<br>
+* Rapid swap configs like quests, locations, hundos etc.
+* Effortlessly hop between devices
+* Portable across PK sites
+* No files or cookies to keep track of - Linked to your Discord account
+> Protip: Configure easily at home on laptop `->` Load on your device
+
+<details><summary>Working with web profiles</summary>
+<p>
+
 > Web profiles are independent of Alerts or Discord settings
+
 ### Saving Your Current Web Profile
 
 1. Below to the `≡` menu icon, tap the 'User Profile' icon.
 1. Find the 'Profile Swapping' menu under the `PROFILE` tab
 1. Rename 'New Backup' to something better and tap `CREATE` to make a new slot with your current settings.
 
-### Loading a Web Profile on a Different Device or Subdomain
+### Loading a Web Profile on a Different Device or PK site
 
 1. Open the 'Profile Swapping' menu as above.
 1. Choose the profile you wish to use and tap `LOAD`.
@@ -139,6 +153,9 @@ Save your customized web settings and effortlessly transfer them across platform
 > **Warning:** Tapping `UPDATE` will immediately overwrite that profile slot with your current settings
 
 <img src="https://github.com/pkradar/wiki-repo/assets/41926716/1e71d19a-8f2b-4893-bdff-3697dd998987" width="300"/><br>
+
+</p>
+</details>
 
 ## Search
 <img src="https://user-images.githubusercontent.com/41926716/199819526-d5d924ab-7fc5-4475-8e77-ccbdb0eb6679.PNG" alt="search types" width="100"/><br>
