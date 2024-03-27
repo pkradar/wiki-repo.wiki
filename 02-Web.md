@@ -1,13 +1,12 @@
 [<img src="https://user-images.githubusercontent.com/41926716/199818448-3087433b-7443-465b-9bad-3d35158edb93.jpeg" alt="hundo" width="600"/>](https://www.pkradar.com)<br>
 
 > Screens shown may differ from the live site.<br>
-Some features only available to elevated accounts.
+Some features only available to privileged accounts.
 
 ## Background
 
 This page is intended for:
 * New members
-* Anybody learning the cutting-edge interface
 * Users migrating from other map systems
 * General Web GUI help
 
@@ -118,16 +117,28 @@ The best stuff is packed in there<br>
 Text content initially available in American English.
 
 # Menu
-## Main Menu Hamburger
+## Main Menu `≡` "Hamburger"
 <img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="hamburger" width="250"/><br><br>
 
-<details><summary>Example menu</summary>
-<p>
+## Profiles
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/dfa47e41-8fd1-408b-a09d-5311e89161b1" width="100"/><br>
 
-<img src="https://user-images.githubusercontent.com/41926716/204335007-8180fb6b-7932-4584-996b-33792f600464.jpeg" alt="main-menu" width="250"/><br><br>
+Save your customized web settings and effortlessly transfer them across platforms with our new web profile/backup feature.
+> Web profiles are independent of Alerts or Discord settings
+### Saving Your Current Web Profile
 
-</p>
-</details>
+1. Below to the `≡` menu icon, tap the 'User Profile' icon.
+1. Find the 'Profile Swapping' menu under the `PROFILE` tab
+1. Rename 'New Backup' to something better and tap `CREATE` to make a new slot with your current settings.
+
+### Loading a Web Profile on a Different Device or Subdomain
+
+1. Open the 'Profile Swapping' menu as above.
+1. Choose the profile you wish to use and tap `LOAD`.
+1. To commit any changes, remember to tap `UPDATE` to save them, or use `DELETE` to remove an unwanted profile.
+> **Warning:** Tapping `UPDATE` will immediately overwrite that profile slot with your current settings
+
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/1e71d19a-8f2b-4893-bdff-3697dd998987" width="300"/><br>
 
 ## Search
 <img src="https://user-images.githubusercontent.com/41926716/199819526-d5d924ab-7fc5-4475-8e77-ccbdb0eb6679.PNG" alt="search types" width="100"/><br>
