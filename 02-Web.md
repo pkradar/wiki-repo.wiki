@@ -219,7 +219,13 @@ One of the main reasons people come here, alerts get their own [Alerts page](./0
 
 ## Nests
 Parks and other public areas sometimes have a dominant spawn, or Nest.<br>
-See [How Nests Work](https://ccev.github.io/nestwatcher/understanding-mechanics/nests-in-pogo.html) to learn how they're determined.<br>
+* Generally they rotate [fortnightly](https://p337.info/pokemongo/countdowns/?id=nest-migration) + events 😵‍💫
+ * Fences based on [OSM](https://www.openstreetmap.org/)
+ * Live spawn scans *are* the nest scanning, not separate
+ * Stats based & reported continuously. *Previously weekly*
+ * Big nests need min ~1h data to recognize a change
+ * Up to 12h for smaller nests or to remove old data
+ * *Fences remain for future scans* 🪹
 
 <img src="https://user-images.githubusercontent.com/41926716/204332715-d485c150-b868-4ed5-81b4-d0bcb892e7b3.JPEG" alt="nests-menu" width="200"/><br>
 
