@@ -137,6 +137,8 @@ Save your customized web settings on our servers<br>
 <details><summary>Working with web profiles</summary>
 <p>
 
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/1e71d19a-8f2b-4893-bdff-3697dd998987" width="300"/><br>
+
 > Web profiles are independent of Alerts or Discord settings
 
 ### Saving Your Current Web Profile
@@ -151,8 +153,6 @@ Save your customized web settings on our servers<br>
 1. Choose the profile you wish to use and tap `LOAD`.
 1. To commit any changes, remember to tap `UPDATE` to save them, or use `DELETE` to remove an unwanted profile.
 > **Warning:** Tapping `UPDATE` will immediately overwrite that profile slot with your current settings
-
-<img src="https://github.com/pkradar/wiki-repo/assets/41926716/1e71d19a-8f2b-4893-bdff-3697dd998987" width="300"/><br>
 
 </p>
 </details>
