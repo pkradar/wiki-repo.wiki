@@ -125,7 +125,7 @@ See what features are enabled on your account
 <img src="https://user-images.githubusercontent.com/41926716/204156764-afb1c88c-e20f-47b5-9b50-8a80f9a2e5e0.jpeg" alt="hamburger" width="250"/><br><br>
 
 ## Profiles
-<img src="https://github.com/pkradar/wiki-repo/assets/41926716/dfa47e41-8fd1-408b-a09d-5311e89161b1" width="100"/><br>
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/4797ed2c-8e0e-4319-832d-8f836b8a0bff" width="100"/><br>
 
 Save your customized web settings on our servers<br>
 * Rapid swap configs like quests, locations, hundos etc.
@@ -219,9 +219,9 @@ One of the main reasons people come here, alerts get their own [Alerts page](./0
 
 ## Nests
 Parks and other public areas sometimes have a dominant spawn, or Nest.<br>
-* Generally they rotate [fortnightly](https://p337.info/pokemongo/countdowns/?id=nest-migration) + events 😵‍💫
+* Generally rotate [fortnightly](https://p337.info/pokemongo/countdowns/?id=nest-migration) + events 😵‍💫
  * Fences based on [OSM](https://www.openstreetmap.org/)
- * Live spawn scans *are* the nest scanning, not separate
+ * Live spawn scans *are* the nest scans, not separate
  * Stats based & reported continuously. *Previously weekly*
  * Big nests need min ~1h data to recognize a change
  * Up to 12h for smaller nests or to remove old data
