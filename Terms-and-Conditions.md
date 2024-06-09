@@ -1,8 +1,8 @@
 # Services
 PK Services are ***news*** valued for directly sourced, vast, timely, accurate, and detailed information.<br>
-Content is exclusive to our sites and should not be reposted or shared without expressed written consent.
+Content is copywrite protected and exclusive to our sites and shall not be reposted or shared without expressed written consent.
 
-Fair Use - Activity is limited to personal gameplay on our sites. Activity shall not degrade the performance or experience of others. Do not resell or exploit any content. Reposting of material in whole or part is strictly forbidden and requires expressed written consent.
+Fair Use - Activity is limited to personal gameplay on our sites. Activity shall not degrade the performance or experience of others. Do not resell or exploit any content. 
 
 By accessing or using PK Services and Sites, you acknowledge and agree that you have read, understand, and agree to be bound by this Terms & Conditions Policy.<br>If you do not agree to these Terms, please do not access or use PK Services and Sites.
 
