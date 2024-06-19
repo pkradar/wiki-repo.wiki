@@ -480,7 +480,7 @@ Filters can be reset for individual submenus without clearing the whole configur
 
 ### Event Effects
 
-<img src="https://user-images.githubusercontent.com/41926716/204629687-57013e7e-33e2-41a0-94c1-38407920b781.PNG" alt="menu-settings-RESET" width="200"/>
+<img src="https://github.com/pkradar/wiki-repo/assets/41926716/b9ef8f4a-f0cb-4863-9cbe-90a0d72b60e3" alt="menu-settings-RESET" width="200"/>
 
 > Some devices may not display effects properly
 
