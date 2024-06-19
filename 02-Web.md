@@ -478,6 +478,21 @@ Filters can be reset for individual submenus without clearing the whole configur
 </p>
 </details>
 
+### Event Effects
+
+<img src="https://user-images.githubusercontent.com/41926716/204629687-57013e7e-33e2-41a0-94c1-38407920b781.PNG" alt="menu-settings-RESET" width="200"/>
+
+> Some devices may not display effects properly
+
+<details><summary>Toggle event effects</summary>
+<p>
+
+1. _Click_ the menu button <img src="https://user-images.githubusercontent.com/41926716/199995527-d8c2044f-f7b6-4a7c-a9a8-d4e89998f1e2.PNG" alt="menu" width="50"/><br><br>
+1. _Expand_ `Settings` then _toggle_ `Disable pi day 🥧🐍`<br><br><img src="https://github.com/pkradar/wiki-repo/assets/41926716/b9ef8f4a-f0cb-4863-9cbe-90a0d72b60e3" alt="event-effects-switch" width="250"/><br><br>
+
+</p>
+</details>
+
 # FAQ
 
 <details><summary>I can't see all the mons, stops, raids, etc.</summary>
