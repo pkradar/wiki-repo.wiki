@@ -186,6 +186,20 @@ One of the main reasons people come here, alerts get their own [Alerts page](./0
 </p>
 </details>
 
+## Scan on demand
+aka Scout
+
+<img src="https://github.com/user-attachments/assets/7a42ee80-d89e-4b4e-a31b-b647659a8364" alt="location button" width="100"/>
+
+
+<details><summary>Send workers to specific location</summary>
+<p>
+
+<img src="https://github.com/user-attachments/assets/6d80f558-1f1e-49f3-beb4-7ee312614065" alt="location button" width="250"/>
+
+</p>
+</details>
+
 ## Location
 <img src="https://user-images.githubusercontent.com/41926716/199819339-c5b2cb60-c13b-494f-87ff-9225c8280bf2.PNG" alt="location button" width="100"/>
 
