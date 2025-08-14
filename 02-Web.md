@@ -363,6 +363,20 @@ See current [solution](https://github.com/mattlesnake/pk/issues/67#issuecomment-
 </p>
 </details>
 
+## Workers or Devices
+<img src="https://github.com/user-attachments/assets/da0ccd69-cfd7-4218-b557-624be0894033" alt="spawn points" width="100"/>
+
+<details><summary>See current scanning locations</summary>
+<p>
+
+Show location of workers to see what's being updated now
+> *Note: "Devices" in the menu actually is a "worker". Multiple workers run on a single physical device*
+
+<img src="https://github.com/user-attachments/assets/da0ccd69-cfd7-4218-b557-624be0894033" alt="spawn points" width="250"/>
+
+</p>
+</details>
+
 ## Gym Badges
 <img src="https://user-images.githubusercontent.com/41926716/198721986-b843eb4a-1349-46ab-bc50-ca389311d409.jpeg" alt="buttons" width="100"/>
 
